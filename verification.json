@@ -4,33 +4,32 @@
     "sha256": "b049cc432d341129404f045756337c6d13b68d97ab05e3a5151009702a58652b"
   },
   "code_files_sha256": {
-    "irrigation_study/__init__.py": "ca402b8333f8b286a610ee49537ddadef18df87d3fa6b6856dd3c1c509f63a75",
+    "irrigation_study/__init__.py": "536de43de9611c26efb4ae8056d52e3c45aa55388c65cf0cf7dffd350216e71e",
     "irrigation_study/core.py": "fce96caeb94cdd2ca8f612471e1128e600773f11d7a1aa5e2d6ada6efaabfa25",
-    "irrigation_study/study.py": "6af84645bb944f8c2cb27acb1be4b23b806485697d9c78b92bb86c7739575b01",
-    "run.sh": "ebec7367a0c54da0cf6759638d51353425f59eb6e89ae2e4c552ec5c5cb2d4b9",
+    "irrigation_study/study.py": "d7e84be8f46a8b9e9325e1d8bcc8a7390e69d2024a9f1f0a39fe47e04a2ce7c8",
+    "run.sh": "4208ff243f2e1d4ba5340ce266dc51964fe689d75bc5274e59f42972922b0aaf",
     "tests/test_core.py": "145b2f9852f0567303832cfd401c90edf6cdbad11f2fb54999d6a75ddb3234c5",
     "tests/test_study.py": "082fdb7b84b3e8835609a9850914122210aa7e11c20b8d543edaa56c941c6d1a"
   },
-  "deferred_rank": 13,
   "evidence": {
     "files_sha256": {
       "analysis.json": "b049cc432d341129404f045756337c6d13b68d97ab05e3a5151009702a58652b",
-      "protocol.json": "cc1f576b2d9a56aee11bacf66e042950b109f0773b16cbddc7c7049b2c040c93",
-      "report.md": "5551438f54e259be14357f08dccf8c56edd2b562c07810ce53f912deeef83e9f",
+      "protocol.json": "14ae00ef14527f0d5594862dc59b6abca23bad14701c85e895a53a0f1477bb59",
+      "report.md": "1bffc0f893d64e855538a4f0be3a90898def7aee23b267a92833f52eef3b8ded",
       "season-results.json": "71179784c9a4f9567e9e730d601b2e250faed65d038753908baa5901105fdfb0"
     },
     "manifest": "evidence/manifest.json",
-    "manifest_sha256": "c69a7b1ce3c30191bfbbfbcfb931c37ddabee8cedbff495984f64953917bb1f8",
+    "manifest_sha256": "621f8f6b97c6bed9e306d6486d5ee84c69d18582450c46ffb343fd3c63a679ac",
     "replay": {
       "command": "PYTHON=python3.13 sh run.sh verify",
       "evidence_files_checked": 4,
       "log": "verification/replay.log",
-      "log_sha256": "d55060ee0cf5472afed176b74f5a8e94587c5dd4dcada6353f54d81cc579e251",
+      "log_sha256": "64fd8391e3ce8a9828e17afb2c9933442f71f9dd3f4fcf5169a0fa9a476e2953",
       "ok": true,
       "replayed_files": 4
     },
     "study_run_log": "verification/study.log",
-    "study_run_log_sha256": "bb6021f34b6f2a184b0c539e33500aaaeb4db30c8843ebb0bf881640f8ad5967"
+    "study_run_log_sha256": "13cc1dc429757276bb6dbac36a6fe5e002a2e21dcaa06fa78a268d078ca4ce55"
   },
   "gate_checks": {
     "all_water_balances_close": true,
@@ -42,10 +41,10 @@
     "scenario_count": 4
   },
   "id": "13",
-  "name": "gnn-deferred-13-irrigation",
+  "name": "gnn-domain-irrigation",
   "protocol": {
     "file": "evidence/protocol.json",
-    "sha256": "cc1f576b2d9a56aee11bacf66e042950b109f0773b16cbddc7c7049b2c040c93"
+    "sha256": "14ae00ef14527f0d5594862dc59b6abca23bad14701c85e895a53a0f1477bb59"
   },
   "python": "3.13.18",
   "release": {
@@ -55,12 +54,13 @@
     "state": "local exploratory candidate, unreleased",
     "uploaded": false
   },
-  "schema": "gnn-deferred-study-verification/v1",
+  "research_rank": 13,
+  "schema": "gnn-research-study-verification/v1",
   "stage": "exploratory-local-pilot",
   "study_metadata": {
     "date": "2026-12-22",
     "release_boundary": "Local exploratory synthetic canal pilot only. No remote writes, publication, merge or deposit. No real watershed calibration claim.",
-    "study": "Deferred Study 13: Irrigation commons and water rights"
+    "study": "GNN Research Study 13: Irrigation commons and water rights"
   },
   "test_runs": {
     "Python 3.13.18": {
@@ -76,8 +76,8 @@
   },
   "verification_logs_sha256": {
     "verification/check.log": "0634fbf6fb882bdaf02174a689319bfc93f9e64d22088f8e3bb01aa8051e7e6c",
-    "verification/replay.log": "d55060ee0cf5472afed176b74f5a8e94587c5dd4dcada6353f54d81cc579e251",
-    "verification/study.log": "bb6021f34b6f2a184b0c539e33500aaaeb4db30c8843ebb0bf881640f8ad5967",
+    "verification/replay.log": "64fd8391e3ce8a9828e17afb2c9933442f71f9dd3f4fcf5169a0fa9a476e2953",
+    "verification/study.log": "13cc1dc429757276bb6dbac36a6fe5e002a2e21dcaa06fa78a268d078ca4ce55",
     "verification/test-index.csv": "07ba5f72c6ce1fe4c44c4fcd243828cc6208d4f433310b7855a942c3fd8e793c"
   },
   "verified_utc": "2026-12-23T02:18:07+00:00"

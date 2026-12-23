@@ -14,7 +14,7 @@
   },
   "release_boundary": "Local exploratory synthetic canal pilot only. No remote writes, publication, merge or deposit. No real watershed calibration claim.",
   "schema": "irrigation-pilot-protocol/v1",
-  "study": "Deferred Study 13: Irrigation commons and water rights",
+  "study": "GNN Research Study 13: Irrigation commons and water rights",
   "synthetic_input": {
     "base_conveyance_loss": 0.15,
     "days_per_season": 120,
