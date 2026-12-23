@@ -1,0 +1,181 @@
+{
+  "title": "Irrigation commons and water rights: what keeps downstream users in a shared system?",
+  "question": "What keeps downstream users in a shared system?",
+  "slug": "irrigation",
+  "category": "Institutions",
+  "headlines": [
+    "36 season rows; all water balances close (max residual 1.776e-15).",
+    "Known drought stress: equal-shares downstream shortfall is below",
+    "Under low advantage, self-interested downstream shortfall is 180.2 vs 71.6"
+  ],
+  "design": {
+    "data": "Synthetic two-user canal (upstream/downstream) over three 120-day seasons Policies: `self_interested` (upstream claims need plus advantage bonus; no",
+    "mechanism": "Infer available flow, maintenance quality and others’ willingness to contribute from deliveries and public accounts. Invest, request a reading or adjust simulated withdrawals. Declare group and individual preferences separately.",
+    "comparison": "Vary upstream advantage and reporting accuracy. Compare equal shares, conditional cooperation and self-interested policies. Measure downstream shortfall, total yield and contribution persistence at fixed inflow.",
+    "gate": "Proceed once water balance closes and downstream shortfall changes in a known stress case. Defer calibration to real watersheds until authoritative allocation and flow histories are available."
+  },
+  "gate_lines": [
+    "all_water_balances_close: True",
+    "known_drought_stress_conditional_below_self: True",
+    "known_drought_stress_equal_below_self: True",
+    "max_balance_error: 1.7763568394002505e-15",
+    "pilot_gate_satisfied: True",
+    "rows: 36",
+    "scenario_count: 4"
+  ],
+  "footer": "Publish a simulation of rule changes informed by field games. Separate physical scarcity from beliefs about compliance. Report the distribution of outcomes under multiple equity criteria.",
+  "alt": "Graphical abstract. What keeps downstream users in a shared system?. 36 season rows; all water balances close (max residual 1.776e-15). Known drought stress: equal-shares downstream shortfall is below Under low advantage, self-interested downstream shortfall is 180.2 vs 71.6. Scope: Publish a simulation of rule changes informed by field games. Separate physical scarcity from beliefs about compliance. Report the distribution of outcomes under multiple equity criteria.",
+  "primary": {
+    "heading": "Scenario comparison (mean across normal, drought and wet synthetic seasons)",
+    "header": [
+      "Scenario",
+      "Policy",
+      "Yield ratio",
+      "Total shortfall",
+      "Downstream shortfall",
+      "Contribution persistence",
+      "Excess waste"
+    ],
+    "rows": [
+      [
+        "low-adv_low-acc",
+        "self_interested",
+        "0.8605",
+        "184.14",
+        "180.23",
+        "0.000",
+        "0.00"
+      ],
+      [
+        "low-adv_low-acc",
+        "equal_shares",
+        "0.8613",
+        "183.04",
+        "71.56",
+        "1.000",
+        "0.00"
+      ],
+      [
+        "low-adv_low-acc",
+        "conditional_cooperation",
+        "0.8544",
+        "192.16",
+        "120.07",
+        "0.572",
+        "0.00"
+      ],
+      [
+        "low-adv_high-acc",
+        "self_interested",
+        "0.8605",
+        "184.14",
+        "180.23",
+        "0.000",
+        "0.00"
+      ],
+      [
+        "low-adv_high-acc",
+        "equal_shares",
+        "0.8613",
+        "183.04",
+        "71.56",
+        "1.000",
+        "0.00"
+      ],
+      [
+        "low-adv_high-acc",
+        "conditional_cooperation",
+        "0.8518",
+        "195.62",
+        "91.02",
+        "0.603",
+        "0.00"
+      ],
+      [
+        "high-adv_low-acc",
+        "self_interested",
+        "0.7969",
+        "268.03",
+        "264.12",
+        "0.000",
+        "202.34"
+      ],
+      [
+        "high-adv_low-acc",
+        "equal_shares",
+        "0.8613",
+        "183.04",
+        "71.56",
+        "1.000",
+        "0.00"
+      ],
+      [
+        "high-adv_low-acc",
+        "conditional_cooperation",
+        "0.8544",
+        "192.16",
+        "120.07",
+        "0.572",
+        "0.00"
+      ],
+      [
+        "high-adv_high-acc",
+        "self_interested",
+        "0.7969",
+        "268.03",
+        "264.12",
+        "0.000",
+        "202.34"
+      ],
+      [
+        "high-adv_high-acc",
+        "equal_shares",
+        "0.8613",
+        "183.04",
+        "71.56",
+        "1.000",
+        "0.00"
+      ],
+      [
+        "high-adv_high-acc",
+        "conditional_cooperation",
+        "0.8518",
+        "195.62",
+        "91.02",
+        "0.603",
+        "0.00"
+      ]
+    ]
+  },
+  "secondary": {
+    "heading": "Known drought stress deltas (downstream shortfall difference)",
+    "header": [
+      "Scenario",
+      "Equal − self",
+      "Conditional − self"
+    ],
+    "rows": [
+      [
+        "low-adv_low-acc",
+        "-273.85",
+        "-155.38"
+      ],
+      [
+        "low-adv_high-acc",
+        "-273.85",
+        "-226.40"
+      ],
+      [
+        "high-adv_low-acc",
+        "-381.81",
+        "-263.35"
+      ],
+      [
+        "high-adv_high-acc",
+        "-381.81",
+        "-334.37"
+      ]
+    ]
+  },
+  "short": "irrigation"
+}
