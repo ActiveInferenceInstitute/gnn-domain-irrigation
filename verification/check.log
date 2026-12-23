@@ -1,0 +1,13 @@
+test_drought_equal_shares_reduces_downstream_shortfall (test_core.IrrigationCoreTests.test_drought_equal_shares_reduces_downstream_shortfall) ... ok
+test_every_policy_and_scenario_starts_within_bounds (test_core.IrrigationCoreTests.test_every_policy_and_scenario_starts_within_bounds) ... ok
+test_high_advantage_self_interested_takes_more (test_core.IrrigationCoreTests.test_high_advantage_self_interested_takes_more) ... ok
+test_inflow_series_deterministic_and_positive (test_core.IrrigationCoreTests.test_inflow_series_deterministic_and_positive) ... ok
+test_signal_series_accuracy_changes_flips (test_core.IrrigationCoreTests.test_signal_series_accuracy_changes_flips) ... ok
+test_water_components_sum_to_inflow (test_core.IrrigationCoreTests.test_water_components_sum_to_inflow) ... ok
+test_generate_and_verify_evidence (test_study.IrrigationStudyTests.test_generate_and_verify_evidence) ... ok
+test_protocol_mentions_all_scenarios_and_policies (test_study.IrrigationStudyTests.test_protocol_mentions_all_scenarios_and_policies) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.022s
+
+OK

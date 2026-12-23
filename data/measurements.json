@@ -1,0 +1,1540 @@
+{
+  "derived": {
+    "rank": 13,
+    "tests": 3
+  },
+  "evidence": {
+    "analysis.json": {
+      "drought_stress_deltas": {
+        "high-adv_high-acc": {
+          "conditional_minus_self_downstream_shortfall": -334.371934061,
+          "equal_minus_self_downstream_shortfall": -381.813581034
+        },
+        "high-adv_low-acc": {
+          "conditional_minus_self_downstream_shortfall": -263.348908481,
+          "equal_minus_self_downstream_shortfall": -381.813581034
+        },
+        "low-adv_high-acc": {
+          "conditional_minus_self_downstream_shortfall": -226.404055573,
+          "equal_minus_self_downstream_shortfall": -273.845702546
+        },
+        "low-adv_low-acc": {
+          "conditional_minus_self_downstream_shortfall": -155.381029993,
+          "equal_minus_self_downstream_shortfall": -273.845702546
+        }
+      },
+      "gate_checks": {
+        "all_water_balances_close": true,
+        "known_drought_stress_conditional_below_self": true,
+        "known_drought_stress_equal_below_self": true,
+        "max_balance_error": 1.7763568394002505e-15,
+        "pilot_gate_satisfied": true,
+        "rows": 36,
+        "scenario_count": 4
+      },
+      "scenarios": {
+        "high-adv_high-acc": {
+          "pairwise": {
+            "conditional_cooperation_minus_equal_shares": {
+              "by_season_downstream_shortfall_difference": {
+                "drought": 47.441646973,
+                "normal": 10.928157922,
+                "wet": 0.0
+              },
+              "mean_contribution_persistence_difference": -0.397222222,
+              "mean_downstream_shortfall_difference": 19.456601632,
+              "mean_yield_ratio_difference": -0.009530101
+            },
+            "conditional_cooperation_minus_self_interested": {
+              "by_season_downstream_shortfall_difference": {
+                "drought": -334.371934061,
+                "normal": -174.059250624,
+                "wet": -10.878854889
+              },
+              "mean_contribution_persistence_difference": 0.602777778,
+              "mean_downstream_shortfall_difference": -173.103346525,
+              "mean_yield_ratio_difference": 0.054858191
+            },
+            "equal_shares_minus_self_interested": {
+              "by_season_downstream_shortfall_difference": {
+                "drought": -381.813581034,
+                "normal": -184.987408546,
+                "wet": -10.878854889
+              },
+              "mean_contribution_persistence_difference": 1.0,
+              "mean_downstream_shortfall_difference": -192.559948157,
+              "mean_yield_ratio_difference": 0.064388292
+            }
+          },
+          "policies": {
+            "conditional_cooperation": {
+              "by_season": {
+                "drought": {
+                  "contribution_persistence": 0.008333333,
+                  "downstream_shortfall": 251.063110882,
+                  "total_shortfall": 528.799923497,
+                  "total_yield": 791.200076503,
+                  "waste_excess": 0.0,
+                  "yield_ratio": 0.599393997
+                },
+                "normal": {
+                  "contribution_persistence": 0.8,
+                  "downstream_shortfall": 21.995893781,
+                  "total_shortfall": 58.060001605,
+                  "total_yield": 1261.939998395,
+                  "waste_excess": 0.0,
+                  "yield_ratio": 0.95601515
+                },
+                "wet": {
+                  "contribution_persistence": 1.0,
+                  "downstream_shortfall": 0.0,
+                  "total_shortfall": 0.0,
+                  "total_yield": 1320.0,
+                  "waste_excess": 0.0,
+                  "yield_ratio": 1.0
+                }
+              },
+              "mean_contribution_persistence": 0.602777778,
+              "mean_downstream_shortfall": 91.019668221,
+              "mean_total_shortfall": 195.619975034,
+              "mean_waste_excess": 0.0,
+              "mean_yield_ratio": 0.851803049
+            },
+            "equal_shares": {
+              "by_season": {
+                "drought": {
+                  "contribution_persistence": 1.0,
+                  "downstream_shortfall": 203.621463909,
+                  "total_shortfall": 497.407984241,
+                  "total_yield": 822.592015759,
+                  "waste_excess": 0.0,
+                  "yield_ratio": 0.62317577
+                },
+                "normal": {
+                  "contribution_persistence": 1.0,
+                  "downstream_shortfall": 11.067735859,
+                  "total_shortfall": 51.674476705,
+                  "total_yield": 1268.325523295,
+                  "waste_excess": 0.0,
+                  "yield_ratio": 0.960852669
+                },
+                "wet": {
+                  "contribution_persistence": 1.0,
+                  "downstream_shortfall": 0.0,
+                  "total_shortfall": 0.038265003,
+                  "total_yield": 1319.961734997,
+                  "waste_excess": 0.0,
+                  "yield_ratio": 0.999971011
+                }
+              },
+              "mean_contribution_persistence": 1.0,
+              "mean_downstream_shortfall": 71.563066589,
+              "mean_total_shortfall": 183.040241983,
+              "mean_waste_excess": 0.0,
+              "mean_yield_ratio": 0.86133315
+            },
+            "self_interested": {
+              "by_season": {
+                "drought": {
+                  "contribution_persistence": 0.0,
+                  "downstream_shortfall": 585.435044943,
+                  "total_shortfall": 597.164360365,
+                  "total_yield": 722.835639635,
+                  "waste_excess": 127.021033514,
+                  "yield_ratio": 0.547602757
+                },
+                "normal": {
+                  "contribution_persistence": 0.0,
+                  "downstream_shortfall": 196.055144405,
+                  "total_shortfall": 196.055144405,
+                  "total_yield": 1123.944855595,
+                  "waste_excess": 240.0,
+                  "yield_ratio": 0.851473375
+                },
+                "wet": {
+                  "contribution_persistence": 0.0,
+                  "downstream_shortfall": 10.878854889,
+                  "total_shortfall": 10.878854889,
+                  "total_yield": 1309.121145111,
+                  "waste_excess": 240.0,
+                  "yield_ratio": 0.991758443
+                }
+              },
+              "mean_contribution_persistence": 0.0,
+              "mean_downstream_shortfall": 264.123014746,
+              "mean_total_shortfall": 268.032786553,
+              "mean_waste_excess": 202.340344505,
+              "mean_yield_ratio": 0.796944858
+            }
+          },
+          "report_accuracy": 0.95,
+          "upstream_advantage": 1
+        },
+        "high-adv_low-acc": {
+          "pairwise": {
+            "conditional_cooperation_minus_equal_shares": {
+              "by_season_downstream_shortfall_difference": {
+                "drought": 118.464672553,
+                "normal": 27.045161029,
+                "wet": 0.0
+              },
+              "mean_contribution_persistence_difference": -0.427777778,
+              "mean_downstream_shortfall_difference": 48.503277861,
+              "mean_yield_ratio_difference": -0.006911743
+            },
+            "conditional_cooperation_minus_self_interested": {
+              "by_season_downstream_shortfall_difference": {
+                "drought": -263.348908481,
+                "normal": -157.942247517,
+                "wet": -10.878854889
+              },
+              "mean_contribution_persistence_difference": 0.572222222,
+              "mean_downstream_shortfall_difference": -144.056670296,
+              "mean_yield_ratio_difference": 0.057476549
+            },
+            "equal_shares_minus_self_interested": {
+              "by_season_downstream_shortfall_difference": {
+                "drought": -381.813581034,
+                "normal": -184.987408546,
+                "wet": -10.878854889
+              },
+              "mean_contribution_persistence_difference": 1.0,
+              "mean_downstream_shortfall_difference": -192.559948157,
+              "mean_yield_ratio_difference": 0.064388292
+            }
+          },
+          "policies": {
+            "conditional_cooperation": {
+              "by_season": {
+                "drought": {
+                  "contribution_persistence": 0.008333333,
+                  "downstream_shortfall": 322.086136462,
+                  "total_shortfall": 516.266448395,
+                  "total_yield": 803.733551605,
+                  "waste_excess": 0.0,
+                  "yield_ratio": 0.608889054
+                },
+                "normal": {
+                  "contribution_persistence": 0.708333333,
+                  "downstream_shortfall": 38.112896888,
+                  "total_shortfall": 60.224778686,
+                  "total_yield": 1259.775221314,
+                  "waste_excess": 0.0,
+                  "yield_ratio": 0.954375168
+                },
+                "wet": {
+                  "contribution_persistence": 1.0,
+                  "downstream_shortfall": 0.0,
+                  "total_shortfall": 0.0,
+                  "total_yield": 1320.0,
+                  "waste_excess": 0.0,
+                  "yield_ratio": 1.0
+                }
+              },
+              "mean_contribution_persistence": 0.572222222,
+              "mean_downstream_shortfall": 120.06634445,
+              "mean_total_shortfall": 192.16374236,
+              "mean_waste_excess": 0.0,
+              "mean_yield_ratio": 0.854421407
+            },
+            "equal_shares": {
+              "by_season": {
+                "drought": {
+                  "contribution_persistence": 1.0,
+                  "downstream_shortfall": 203.621463909,
+                  "total_shortfall": 497.407984241,
+                  "total_yield": 822.592015759,
+                  "waste_excess": 0.0,
+                  "yield_ratio": 0.62317577
+                },
+                "normal": {
+                  "contribution_persistence": 1.0,
+                  "downstream_shortfall": 11.067735859,
+                  "total_shortfall": 51.674476705,
+                  "total_yield": 1268.325523295,
+                  "waste_excess": 0.0,
+                  "yield_ratio": 0.960852669
+                },
+                "wet": {
+                  "contribution_persistence": 1.0,
+                  "downstream_shortfall": 0.0,
+                  "total_shortfall": 0.038265003,
+                  "total_yield": 1319.961734997,
+                  "waste_excess": 0.0,
+                  "yield_ratio": 0.999971011
+                }
+              },
+              "mean_contribution_persistence": 1.0,
+              "mean_downstream_shortfall": 71.563066589,
+              "mean_total_shortfall": 183.040241983,
+              "mean_waste_excess": 0.0,
+              "mean_yield_ratio": 0.86133315
+            },
+            "self_interested": {
+              "by_season": {
+                "drought": {
+                  "contribution_persistence": 0.0,
+                  "downstream_shortfall": 585.435044943,
+                  "total_shortfall": 597.164360365,
+                  "total_yield": 722.835639635,
+                  "waste_excess": 127.021033514,
+                  "yield_ratio": 0.547602757
+                },
+                "normal": {
+                  "contribution_persistence": 0.0,
+                  "downstream_shortfall": 196.055144405,
+                  "total_shortfall": 196.055144405,
+                  "total_yield": 1123.944855595,
+                  "waste_excess": 240.0,
+                  "yield_ratio": 0.851473375
+                },
+                "wet": {
+                  "contribution_persistence": 0.0,
+                  "downstream_shortfall": 10.878854889,
+                  "total_shortfall": 10.878854889,
+                  "total_yield": 1309.121145111,
+                  "waste_excess": 240.0,
+                  "yield_ratio": 0.991758443
+                }
+              },
+              "mean_contribution_persistence": 0.0,
+              "mean_downstream_shortfall": 264.123014746,
+              "mean_total_shortfall": 268.032786553,
+              "mean_waste_excess": 202.340344505,
+              "mean_yield_ratio": 0.796944858
+            }
+          },
+          "report_accuracy": 0.55,
+          "upstream_advantage": 1
+        },
+        "low-adv_high-acc": {
+          "pairwise": {
+            "conditional_cooperation_minus_equal_shares": {
+              "by_season_downstream_shortfall_difference": {
+                "drought": 47.441646973,
+                "normal": 10.928157922,
+                "wet": 0.0
+              },
+              "mean_contribution_persistence_difference": -0.397222222,
+              "mean_downstream_shortfall_difference": 19.456601632,
+              "mean_yield_ratio_difference": -0.009530101
+            },
+            "conditional_cooperation_minus_self_interested": {
+              "by_season_downstream_shortfall_difference": {
+                "drought": -226.404055573,
+                "normal": -41.223064839,
+                "wet": 0.0
+              },
+              "mean_contribution_persistence_difference": 0.602777778,
+              "mean_downstream_shortfall_difference": -89.209040137,
+              "mean_yield_ratio_difference": -0.008698103
+            },
+            "equal_shares_minus_self_interested": {
+              "by_season_downstream_shortfall_difference": {
+                "drought": -273.845702546,
+                "normal": -52.151222761,
+                "wet": 0.0
+              },
+              "mean_contribution_persistence_difference": 1.0,
+              "mean_downstream_shortfall_difference": -108.665641769,
+              "mean_yield_ratio_difference": 0.000831998
+            }
+          },
+          "policies": {
+            "conditional_cooperation": {
+              "by_season": {
+                "drought": {
+                  "contribution_persistence": 0.008333333,
+                  "downstream_shortfall": 251.063110882,
+                  "total_shortfall": 528.799923497,
+                  "total_yield": 791.200076503,
+                  "waste_excess": 0.0,
+                  "yield_ratio": 0.599393997
+                },
+                "normal": {
+                  "contribution_persistence": 0.8,
+                  "downstream_shortfall": 21.995893781,
+                  "total_shortfall": 58.060001605,
+                  "total_yield": 1261.939998395,
+                  "waste_excess": 0.0,
+                  "yield_ratio": 0.95601515
+                },
+                "wet": {
+                  "contribution_persistence": 1.0,
+                  "downstream_shortfall": 0.0,
+                  "total_shortfall": 0.0,
+                  "total_yield": 1320.0,
+                  "waste_excess": 0.0,
+                  "yield_ratio": 1.0
+                }
+              },
+              "mean_contribution_persistence": 0.602777778,
+              "mean_downstream_shortfall": 91.019668221,
+              "mean_total_shortfall": 195.619975034,
+              "mean_waste_excess": 0.0,
+              "mean_yield_ratio": 0.851803049
+            },
+            "equal_shares": {
+              "by_season": {
+                "drought": {
+                  "contribution_persistence": 1.0,
+                  "downstream_shortfall": 203.621463909,
+                  "total_shortfall": 497.407984241,
+                  "total_yield": 822.592015759,
+                  "waste_excess": 0.0,
+                  "yield_ratio": 0.62317577
+                },
+                "normal": {
+                  "contribution_persistence": 1.0,
+                  "downstream_shortfall": 11.067735859,
+                  "total_shortfall": 51.674476705,
+                  "total_yield": 1268.325523295,
+                  "waste_excess": 0.0,
+                  "yield_ratio": 0.960852669
+                },
+                "wet": {
+                  "contribution_persistence": 1.0,
+                  "downstream_shortfall": 0.0,
+                  "total_shortfall": 0.038265003,
+                  "total_yield": 1319.961734997,
+                  "waste_excess": 0.0,
+                  "yield_ratio": 0.999971011
+                }
+              },
+              "mean_contribution_persistence": 1.0,
+              "mean_downstream_shortfall": 71.563066589,
+              "mean_total_shortfall": 183.040241983,
+              "mean_waste_excess": 0.0,
+              "mean_yield_ratio": 0.86133315
+            },
+            "self_interested": {
+              "by_season": {
+                "drought": {
+                  "contribution_persistence": 0.0,
+                  "downstream_shortfall": 477.467166455,
+                  "total_shortfall": 489.196481878,
+                  "total_yield": 830.803518122,
+                  "waste_excess": 0.0,
+                  "yield_ratio": 0.629396605
+                },
+                "normal": {
+                  "contribution_persistence": 0.0,
+                  "downstream_shortfall": 63.21895862,
+                  "total_shortfall": 63.21895862,
+                  "total_yield": 1256.78104138,
+                  "waste_excess": 0.0,
+                  "yield_ratio": 0.95210685
+                },
+                "wet": {
+                  "contribution_persistence": 0.0,
+                  "downstream_shortfall": 0.0,
+                  "total_shortfall": 0.0,
+                  "total_yield": 1320.0,
+                  "waste_excess": 0.0,
+                  "yield_ratio": 1.0
+                }
+              },
+              "mean_contribution_persistence": 0.0,
+              "mean_downstream_shortfall": 180.228708358,
+              "mean_total_shortfall": 184.138480166,
+              "mean_waste_excess": 0.0,
+              "mean_yield_ratio": 0.860501152
+            }
+          },
+          "report_accuracy": 0.95,
+          "upstream_advantage": 0
+        },
+        "low-adv_low-acc": {
+          "pairwise": {
+            "conditional_cooperation_minus_equal_shares": {
+              "by_season_downstream_shortfall_difference": {
+                "drought": 118.464672553,
+                "normal": 27.045161029,
+                "wet": 0.0
+              },
+              "mean_contribution_persistence_difference": -0.427777778,
+              "mean_downstream_shortfall_difference": 48.503277861,
+              "mean_yield_ratio_difference": -0.006911743
+            },
+            "conditional_cooperation_minus_self_interested": {
+              "by_season_downstream_shortfall_difference": {
+                "drought": -155.381029993,
+                "normal": -25.106061732,
+                "wet": 0.0
+              },
+              "mean_contribution_persistence_difference": 0.572222222,
+              "mean_downstream_shortfall_difference": -60.162363908,
+              "mean_yield_ratio_difference": -0.006079745
+            },
+            "equal_shares_minus_self_interested": {
+              "by_season_downstream_shortfall_difference": {
+                "drought": -273.845702546,
+                "normal": -52.151222761,
+                "wet": 0.0
+              },
+              "mean_contribution_persistence_difference": 1.0,
+              "mean_downstream_shortfall_difference": -108.665641769,
+              "mean_yield_ratio_difference": 0.000831998
+            }
+          },
+          "policies": {
+            "conditional_cooperation": {
+              "by_season": {
+                "drought": {
+                  "contribution_persistence": 0.008333333,
+                  "downstream_shortfall": 322.086136462,
+                  "total_shortfall": 516.266448395,
+                  "total_yield": 803.733551605,
+                  "waste_excess": 0.0,
+                  "yield_ratio": 0.608889054
+                },
+                "normal": {
+                  "contribution_persistence": 0.708333333,
+                  "downstream_shortfall": 38.112896888,
+                  "total_shortfall": 60.224778686,
+                  "total_yield": 1259.775221314,
+                  "waste_excess": 0.0,
+                  "yield_ratio": 0.954375168
+                },
+                "wet": {
+                  "contribution_persistence": 1.0,
+                  "downstream_shortfall": 0.0,
+                  "total_shortfall": 0.0,
+                  "total_yield": 1320.0,
+                  "waste_excess": 0.0,
+                  "yield_ratio": 1.0
+                }
+              },
+              "mean_contribution_persistence": 0.572222222,
+              "mean_downstream_shortfall": 120.06634445,
+              "mean_total_shortfall": 192.16374236,
+              "mean_waste_excess": 0.0,
+              "mean_yield_ratio": 0.854421407
+            },
+            "equal_shares": {
+              "by_season": {
+                "drought": {
+                  "contribution_persistence": 1.0,
+                  "downstream_shortfall": 203.621463909,
+                  "total_shortfall": 497.407984241,
+                  "total_yield": 822.592015759,
+                  "waste_excess": 0.0,
+                  "yield_ratio": 0.62317577
+                },
+                "normal": {
+                  "contribution_persistence": 1.0,
+                  "downstream_shortfall": 11.067735859,
+                  "total_shortfall": 51.674476705,
+                  "total_yield": 1268.325523295,
+                  "waste_excess": 0.0,
+                  "yield_ratio": 0.960852669
+                },
+                "wet": {
+                  "contribution_persistence": 1.0,
+                  "downstream_shortfall": 0.0,
+                  "total_shortfall": 0.038265003,
+                  "total_yield": 1319.961734997,
+                  "waste_excess": 0.0,
+                  "yield_ratio": 0.999971011
+                }
+              },
+              "mean_contribution_persistence": 1.0,
+              "mean_downstream_shortfall": 71.563066589,
+              "mean_total_shortfall": 183.040241983,
+              "mean_waste_excess": 0.0,
+              "mean_yield_ratio": 0.86133315
+            },
+            "self_interested": {
+              "by_season": {
+                "drought": {
+                  "contribution_persistence": 0.0,
+                  "downstream_shortfall": 477.467166455,
+                  "total_shortfall": 489.196481878,
+                  "total_yield": 830.803518122,
+                  "waste_excess": 0.0,
+                  "yield_ratio": 0.629396605
+                },
+                "normal": {
+                  "contribution_persistence": 0.0,
+                  "downstream_shortfall": 63.21895862,
+                  "total_shortfall": 63.21895862,
+                  "total_yield": 1256.78104138,
+                  "waste_excess": 0.0,
+                  "yield_ratio": 0.95210685
+                },
+                "wet": {
+                  "contribution_persistence": 0.0,
+                  "downstream_shortfall": 0.0,
+                  "total_shortfall": 0.0,
+                  "total_yield": 1320.0,
+                  "waste_excess": 0.0,
+                  "yield_ratio": 1.0
+                }
+              },
+              "mean_contribution_persistence": 0.0,
+              "mean_downstream_shortfall": 180.228708358,
+              "mean_total_shortfall": 184.138480166,
+              "mean_waste_excess": 0.0,
+              "mean_yield_ratio": 0.860501152
+            }
+          },
+          "report_accuracy": 0.55,
+          "upstream_advantage": 0
+        }
+      },
+      "schema": "irrigation-pilot-analysis/v1",
+      "unit_of_analysis": "synthetic season within scenario (3 seasons x 4 scenarios x 3 policies)"
+    },
+    "protocol.json": {
+      "accounting": "inflow = upstream withdrawal + conveyance loss + downstream available; downstream available = withdrawal + unused spill; conveyance loss = (inflow-upstream withdrawal) * effective loss rate",
+      "date": "2026-12-22",
+      "gate_checks": "water balance closes every day; downstream shortfall in known drought stress case is lower under equal shares than self-interested policy",
+      "limitations": [
+        "Synthetic two-user canal; not calibrated to a real watershed.",
+        "Preferences and maintenance effects are modeled, not estimated from field data.",
+        "Three synthetic seasons and four reporting-accuracy/advantage scenarios only."
+      ],
+      "policy_definitions": {
+        "conditional_cooperation": "upstream restrains to fair share when noisy downstream-shortage signal is 1 else takes need_upstream; both contribute maintenance on day 0 and after a previous fair day (withdrawal <= 0.5*inflow+0.25 and downstream shortfall <=0.5)",
+        "equal_shares": "upstream withdraws min(inflow, need_upstream, 0.5*inflow); both users contribute maintenance every day",
+        "self_interested": "upstream withdraws min(inflow, need_upstream + advantage_bonus*advantage); downstream takes min(available, need_downstream); no maintenance"
+      },
+      "release_boundary": "Local exploratory synthetic canal pilot only. No remote writes, publication, merge or deposit. No real watershed calibration claim.",
+      "schema": "irrigation-pilot-protocol/v1",
+      "study": "Deferred Study 13: Irrigation commons and water rights",
+      "synthetic_input": {
+        "base_conveyance_loss": 0.15,
+        "days_per_season": 120,
+        "maintenance_loss_reduction_each": 0.04,
+        "minimum_loss": 0.07,
+        "needs": {
+          "downstream": 5.0,
+          "upstream": 6.0
+        },
+        "policies": [
+          "self_interested",
+          "equal_shares",
+          "conditional_cooperation"
+        ],
+        "scenarios": [
+          {
+            "label": "low-adv_low-acc",
+            "report_accuracy": 0.55,
+            "upstream_advantage": 0
+          },
+          {
+            "label": "low-adv_high-acc",
+            "report_accuracy": 0.95,
+            "upstream_advantage": 0
+          },
+          {
+            "label": "high-adv_low-acc",
+            "report_accuracy": 0.55,
+            "upstream_advantage": 1
+          },
+          {
+            "label": "high-adv_high-acc",
+            "report_accuracy": 0.95,
+            "upstream_advantage": 1
+          }
+        ],
+        "seasons": [
+          {
+            "amplitude": 2.0,
+            "label": "normal",
+            "mean_inflow": 12.0,
+            "seed": 13100
+          },
+          {
+            "amplitude": 1.2,
+            "label": "drought",
+            "mean_inflow": 7.0,
+            "seed": 13200
+          },
+          {
+            "amplitude": 2.5,
+            "label": "wet",
+            "mean_inflow": 16.0,
+            "seed": 13300
+          }
+        ],
+        "seed_note": "deterministic seeds in SEASONS; inflow = mean + 2*sin(2*pi*day/60) + seeded normal noise, floor 1.0",
+        "upstream_advantage_claim_bonus": 2.0
+      }
+    },
+    "season-results.json": [
+      {
+        "contribution_persistence": 0.0,
+        "conveyance_loss": 109.016536419,
+        "days": 120,
+        "downstream_contribution_rate": 0.0,
+        "downstream_delivered": 536.78104138,
+        "downstream_shortfall": 63.21895862,
+        "downstream_shortfall_share": 1.0,
+        "max_balance_error": 0.0,
+        "policy": "self_interested",
+        "report_accuracy": 0.55,
+        "scenario": "low-adv_low-acc",
+        "season": "normal",
+        "spill": 80.979331661,
+        "total_shortfall": 63.21895862,
+        "total_yield": 1256.78104138,
+        "upstream_advantage": 0,
+        "upstream_contribution_rate": 0.0,
+        "upstream_delivered": 720.0,
+        "upstream_shortfall": 0.0,
+        "waste_excess": 0.0,
+        "water_balance_ok": true,
+        "yield_ratio": 0.95210685
+      },
+      {
+        "contribution_persistence": 1.0,
+        "conveyance_loss": 53.716855521,
+        "days": 120,
+        "downstream_contribution_rate": 1.0,
+        "downstream_delivered": 588.932264141,
+        "downstream_shortfall": 11.067735859,
+        "downstream_shortfall_share": 0.214181866,
+        "max_balance_error": 0.0,
+        "policy": "equal_shares",
+        "report_accuracy": 0.55,
+        "scenario": "low-adv_low-acc",
+        "season": "normal",
+        "spill": 124.734530644,
+        "total_shortfall": 51.674476705,
+        "total_yield": 1268.325523295,
+        "upstream_advantage": 0,
+        "upstream_contribution_rate": 1.0,
+        "upstream_delivered": 679.393259154,
+        "upstream_shortfall": 40.606740846,
+        "waste_excess": 0.0,
+        "water_balance_ok": true,
+        "yield_ratio": 0.960852669
+      },
+      {
+        "contribution_persistence": 0.708333333,
+        "conveyance_loss": 65.931616518,
+        "days": 120,
+        "downstream_contribution_rate": 0.708333333,
+        "downstream_delivered": 561.887103112,
+        "downstream_shortfall": 38.112896888,
+        "downstream_shortfall_share": 0.632844117,
+        "max_balance_error": 0.0,
+        "policy": "conditional_cooperation",
+        "report_accuracy": 0.55,
+        "scenario": "low-adv_low-acc",
+        "season": "normal",
+        "spill": 121.070071628,
+        "total_shortfall": 60.224778686,
+        "total_yield": 1259.775221314,
+        "upstream_advantage": 0,
+        "upstream_contribution_rate": 0.708333333,
+        "upstream_delivered": 697.888118202,
+        "upstream_shortfall": 22.111881798,
+        "waste_excess": 0.0,
+        "water_balance_ok": true,
+        "yield_ratio": 0.954375168
+      },
+      {
+        "contribution_persistence": 0.0,
+        "conveyance_loss": 21.623441214,
+        "days": 120,
+        "downstream_contribution_rate": 0.0,
+        "downstream_delivered": 122.532833545,
+        "downstream_shortfall": 477.467166455,
+        "downstream_shortfall_share": 0.976023304,
+        "max_balance_error": 8.881784197001252e-16,
+        "policy": "self_interested",
+        "report_accuracy": 0.55,
+        "scenario": "low-adv_low-acc",
+        "season": "drought",
+        "spill": 0.0,
+        "total_shortfall": 489.196481878,
+        "total_yield": 830.803518122,
+        "upstream_advantage": 0,
+        "upstream_contribution_rate": 0.0,
+        "upstream_delivered": 708.270684577,
+        "upstream_shortfall": 11.729315423,
+        "waste_excess": 0.0,
+        "water_balance_ok": true,
+        "yield_ratio": 0.629396605
+      },
+      {
+        "contribution_persistence": 1.0,
+        "conveyance_loss": 29.834943577,
+        "days": 120,
+        "downstream_contribution_rate": 1.0,
+        "downstream_delivered": 396.378536091,
+        "downstream_shortfall": 203.621463909,
+        "downstream_shortfall_share": 0.409365089,
+        "max_balance_error": 8.881784197001252e-16,
+        "policy": "equal_shares",
+        "report_accuracy": 0.55,
+        "scenario": "low-adv_low-acc",
+        "season": "drought",
+        "spill": 0.0,
+        "total_shortfall": 497.407984241,
+        "total_yield": 822.592015759,
+        "upstream_advantage": 0,
+        "upstream_contribution_rate": 1.0,
+        "upstream_delivered": 426.213479668,
+        "upstream_shortfall": 293.786520332,
+        "waste_excess": 0.0,
+        "water_balance_ok": true,
+        "yield_ratio": 0.62317577
+      },
+      {
+        "contribution_persistence": 0.008333333,
+        "conveyance_loss": 48.69340773,
+        "days": 120,
+        "downstream_contribution_rate": 0.008333333,
+        "downstream_delivered": 277.913863538,
+        "downstream_shortfall": 322.086136462,
+        "downstream_shortfall_share": 0.623875786,
+        "max_balance_error": 8.881784197001252e-16,
+        "policy": "conditional_cooperation",
+        "report_accuracy": 0.55,
+        "scenario": "low-adv_low-acc",
+        "season": "drought",
+        "spill": 0.0,
+        "total_shortfall": 516.266448395,
+        "total_yield": 803.733551605,
+        "upstream_advantage": 0,
+        "upstream_contribution_rate": 0.008333333,
+        "upstream_delivered": 525.819688067,
+        "upstream_shortfall": 194.180311933,
+        "waste_excess": 0.0,
+        "water_balance_ok": true,
+        "yield_ratio": 0.608889054
+      },
+      {
+        "contribution_persistence": 0.0,
+        "conveyance_loss": 178.995296479,
+        "days": 120,
+        "downstream_contribution_rate": 0.0,
+        "downstream_delivered": 600.0,
+        "downstream_shortfall": 0.0,
+        "downstream_shortfall_share": 0.0,
+        "max_balance_error": 1.7763568394002505e-15,
+        "policy": "self_interested",
+        "report_accuracy": 0.55,
+        "scenario": "low-adv_low-acc",
+        "season": "wet",
+        "spill": 414.306680046,
+        "total_shortfall": 0.0,
+        "total_yield": 1320.0,
+        "upstream_advantage": 0,
+        "upstream_contribution_rate": 0.0,
+        "upstream_delivered": 720.0,
+        "upstream_shortfall": 0.0,
+        "waste_excess": 0.0,
+        "water_balance_ok": true,
+        "yield_ratio": 1.0
+      },
+      {
+        "contribution_persistence": 1.0,
+        "conveyance_loss": 83.533816907,
+        "days": 120,
+        "downstream_contribution_rate": 1.0,
+        "downstream_delivered": 600.0,
+        "downstream_shortfall": 0.0,
+        "downstream_shortfall_share": 0.0,
+        "max_balance_error": 1.7763568394002505e-15,
+        "policy": "equal_shares",
+        "report_accuracy": 0.55,
+        "scenario": "low-adv_low-acc",
+        "season": "wet",
+        "spill": 509.806424621,
+        "total_shortfall": 0.038265003,
+        "total_yield": 1319.961734997,
+        "upstream_advantage": 0,
+        "upstream_contribution_rate": 1.0,
+        "upstream_delivered": 719.961734997,
+        "upstream_shortfall": 0.038265003,
+        "waste_excess": 0.0,
+        "water_balance_ok": true,
+        "yield_ratio": 0.999971011
+      },
+      {
+        "contribution_persistence": 1.0,
+        "conveyance_loss": 83.531138357,
+        "days": 120,
+        "downstream_contribution_rate": 1.0,
+        "downstream_delivered": 600.0,
+        "downstream_shortfall": 0.0,
+        "downstream_shortfall_share": 0.0,
+        "max_balance_error": 1.7763568394002505e-15,
+        "policy": "conditional_cooperation",
+        "report_accuracy": 0.55,
+        "scenario": "low-adv_low-acc",
+        "season": "wet",
+        "spill": 509.770838168,
+        "total_shortfall": 0.0,
+        "total_yield": 1320.0,
+        "upstream_advantage": 0,
+        "upstream_contribution_rate": 1.0,
+        "upstream_delivered": 720.0,
+        "upstream_shortfall": 0.0,
+        "waste_excess": 0.0,
+        "water_balance_ok": true,
+        "yield_ratio": 1.0
+      },
+      {
+        "contribution_persistence": 0.0,
+        "conveyance_loss": 109.016536419,
+        "days": 120,
+        "downstream_contribution_rate": 0.0,
+        "downstream_delivered": 536.78104138,
+        "downstream_shortfall": 63.21895862,
+        "downstream_shortfall_share": 1.0,
+        "max_balance_error": 0.0,
+        "policy": "self_interested",
+        "report_accuracy": 0.95,
+        "scenario": "low-adv_high-acc",
+        "season": "normal",
+        "spill": 80.979331661,
+        "total_shortfall": 63.21895862,
+        "total_yield": 1256.78104138,
+        "upstream_advantage": 0,
+        "upstream_contribution_rate": 0.0,
+        "upstream_delivered": 720.0,
+        "upstream_shortfall": 0.0,
+        "waste_excess": 0.0,
+        "water_balance_ok": true,
+        "yield_ratio": 0.95210685
+      },
+      {
+        "contribution_persistence": 1.0,
+        "conveyance_loss": 53.716855521,
+        "days": 120,
+        "downstream_contribution_rate": 1.0,
+        "downstream_delivered": 588.932264141,
+        "downstream_shortfall": 11.067735859,
+        "downstream_shortfall_share": 0.214181866,
+        "max_balance_error": 0.0,
+        "policy": "equal_shares",
+        "report_accuracy": 0.95,
+        "scenario": "low-adv_high-acc",
+        "season": "normal",
+        "spill": 124.734530644,
+        "total_shortfall": 51.674476705,
+        "total_yield": 1268.325523295,
+        "upstream_advantage": 0,
+        "upstream_contribution_rate": 1.0,
+        "upstream_delivered": 679.393259154,
+        "upstream_shortfall": 40.606740846,
+        "waste_excess": 0.0,
+        "water_balance_ok": true,
+        "yield_ratio": 0.960852669
+      },
+      {
+        "contribution_persistence": 0.8,
+        "conveyance_loss": 63.163596451,
+        "days": 120,
+        "downstream_contribution_rate": 0.8,
+        "downstream_delivered": 578.004106219,
+        "downstream_shortfall": 21.995893781,
+        "downstream_shortfall_share": 0.378847626,
+        "max_balance_error": 0.0,
+        "policy": "conditional_cooperation",
+        "report_accuracy": 0.95,
+        "scenario": "low-adv_high-acc",
+        "season": "normal",
+        "spill": 121.673314614,
+        "total_shortfall": 58.060001605,
+        "total_yield": 1261.939998395,
+        "upstream_advantage": 0,
+        "upstream_contribution_rate": 0.8,
+        "upstream_delivered": 683.935892175,
+        "upstream_shortfall": 36.064107825,
+        "waste_excess": 0.0,
+        "water_balance_ok": true,
+        "yield_ratio": 0.95601515
+      },
+      {
+        "contribution_persistence": 0.0,
+        "conveyance_loss": 21.623441214,
+        "days": 120,
+        "downstream_contribution_rate": 0.0,
+        "downstream_delivered": 122.532833545,
+        "downstream_shortfall": 477.467166455,
+        "downstream_shortfall_share": 0.976023304,
+        "max_balance_error": 8.881784197001252e-16,
+        "policy": "self_interested",
+        "report_accuracy": 0.95,
+        "scenario": "low-adv_high-acc",
+        "season": "drought",
+        "spill": 0.0,
+        "total_shortfall": 489.196481878,
+        "total_yield": 830.803518122,
+        "upstream_advantage": 0,
+        "upstream_contribution_rate": 0.0,
+        "upstream_delivered": 708.270684577,
+        "upstream_shortfall": 11.729315423,
+        "waste_excess": 0.0,
+        "water_balance_ok": true,
+        "yield_ratio": 0.629396605
+      },
+      {
+        "contribution_persistence": 1.0,
+        "conveyance_loss": 29.834943577,
+        "days": 120,
+        "downstream_contribution_rate": 1.0,
+        "downstream_delivered": 396.378536091,
+        "downstream_shortfall": 203.621463909,
+        "downstream_shortfall_share": 0.409365089,
+        "max_balance_error": 8.881784197001252e-16,
+        "policy": "equal_shares",
+        "report_accuracy": 0.95,
+        "scenario": "low-adv_high-acc",
+        "season": "drought",
+        "spill": 0.0,
+        "total_shortfall": 497.407984241,
+        "total_yield": 822.592015759,
+        "upstream_advantage": 0,
+        "upstream_contribution_rate": 1.0,
+        "upstream_delivered": 426.213479668,
+        "upstream_shortfall": 293.786520332,
+        "waste_excess": 0.0,
+        "water_balance_ok": true,
+        "yield_ratio": 0.62317577
+      },
+      {
+        "contribution_persistence": 0.008333333,
+        "conveyance_loss": 61.226882833,
+        "days": 120,
+        "downstream_contribution_rate": 0.008333333,
+        "downstream_delivered": 348.936889118,
+        "downstream_shortfall": 251.063110882,
+        "downstream_shortfall_share": 0.474779023,
+        "max_balance_error": 8.881784197001252e-16,
+        "policy": "conditional_cooperation",
+        "report_accuracy": 0.95,
+        "scenario": "low-adv_high-acc",
+        "season": "drought",
+        "spill": 0.0,
+        "total_shortfall": 528.799923497,
+        "total_yield": 791.200076503,
+        "upstream_advantage": 0,
+        "upstream_contribution_rate": 0.008333333,
+        "upstream_delivered": 442.263187385,
+        "upstream_shortfall": 277.736812615,
+        "waste_excess": 0.0,
+        "water_balance_ok": true,
+        "yield_ratio": 0.599393997
+      },
+      {
+        "contribution_persistence": 0.0,
+        "conveyance_loss": 178.995296479,
+        "days": 120,
+        "downstream_contribution_rate": 0.0,
+        "downstream_delivered": 600.0,
+        "downstream_shortfall": 0.0,
+        "downstream_shortfall_share": 0.0,
+        "max_balance_error": 1.7763568394002505e-15,
+        "policy": "self_interested",
+        "report_accuracy": 0.95,
+        "scenario": "low-adv_high-acc",
+        "season": "wet",
+        "spill": 414.306680046,
+        "total_shortfall": 0.0,
+        "total_yield": 1320.0,
+        "upstream_advantage": 0,
+        "upstream_contribution_rate": 0.0,
+        "upstream_delivered": 720.0,
+        "upstream_shortfall": 0.0,
+        "waste_excess": 0.0,
+        "water_balance_ok": true,
+        "yield_ratio": 1.0
+      },
+      {
+        "contribution_persistence": 1.0,
+        "conveyance_loss": 83.533816907,
+        "days": 120,
+        "downstream_contribution_rate": 1.0,
+        "downstream_delivered": 600.0,
+        "downstream_shortfall": 0.0,
+        "downstream_shortfall_share": 0.0,
+        "max_balance_error": 1.7763568394002505e-15,
+        "policy": "equal_shares",
+        "report_accuracy": 0.95,
+        "scenario": "low-adv_high-acc",
+        "season": "wet",
+        "spill": 509.806424621,
+        "total_shortfall": 0.038265003,
+        "total_yield": 1319.961734997,
+        "upstream_advantage": 0,
+        "upstream_contribution_rate": 1.0,
+        "upstream_delivered": 719.961734997,
+        "upstream_shortfall": 0.038265003,
+        "waste_excess": 0.0,
+        "water_balance_ok": true,
+        "yield_ratio": 0.999971011
+      },
+      {
+        "contribution_persistence": 1.0,
+        "conveyance_loss": 83.531138357,
+        "days": 120,
+        "downstream_contribution_rate": 1.0,
+        "downstream_delivered": 600.0,
+        "downstream_shortfall": 0.0,
+        "downstream_shortfall_share": 0.0,
+        "max_balance_error": 1.7763568394002505e-15,
+        "policy": "conditional_cooperation",
+        "report_accuracy": 0.95,
+        "scenario": "low-adv_high-acc",
+        "season": "wet",
+        "spill": 509.770838168,
+        "total_shortfall": 0.0,
+        "total_yield": 1320.0,
+        "upstream_advantage": 0,
+        "upstream_contribution_rate": 1.0,
+        "upstream_delivered": 720.0,
+        "upstream_shortfall": 0.0,
+        "waste_excess": 0.0,
+        "water_balance_ok": true,
+        "yield_ratio": 1.0
+      },
+      {
+        "contribution_persistence": 0.0,
+        "conveyance_loss": 73.016536419,
+        "days": 120,
+        "downstream_contribution_rate": 0.0,
+        "downstream_delivered": 403.944855595,
+        "downstream_shortfall": 196.055144405,
+        "downstream_shortfall_share": 1.0,
+        "max_balance_error": 1.7763568394002505e-15,
+        "policy": "self_interested",
+        "report_accuracy": 0.55,
+        "scenario": "high-adv_low-acc",
+        "season": "normal",
+        "spill": 9.815517446,
+        "total_shortfall": 196.055144405,
+        "total_yield": 1123.944855595,
+        "upstream_advantage": 1,
+        "upstream_contribution_rate": 0.0,
+        "upstream_delivered": 960.0,
+        "upstream_shortfall": 0.0,
+        "waste_excess": 240.0,
+        "water_balance_ok": true,
+        "yield_ratio": 0.851473375
+      },
+      {
+        "contribution_persistence": 1.0,
+        "conveyance_loss": 53.716855521,
+        "days": 120,
+        "downstream_contribution_rate": 1.0,
+        "downstream_delivered": 588.932264141,
+        "downstream_shortfall": 11.067735859,
+        "downstream_shortfall_share": 0.214181866,
+        "max_balance_error": 0.0,
+        "policy": "equal_shares",
+        "report_accuracy": 0.55,
+        "scenario": "high-adv_low-acc",
+        "season": "normal",
+        "spill": 124.734530644,
+        "total_shortfall": 51.674476705,
+        "total_yield": 1268.325523295,
+        "upstream_advantage": 1,
+        "upstream_contribution_rate": 1.0,
+        "upstream_delivered": 679.393259154,
+        "upstream_shortfall": 40.606740846,
+        "waste_excess": 0.0,
+        "water_balance_ok": true,
+        "yield_ratio": 0.960852669
+      },
+      {
+        "contribution_persistence": 0.708333333,
+        "conveyance_loss": 65.931616518,
+        "days": 120,
+        "downstream_contribution_rate": 0.708333333,
+        "downstream_delivered": 561.887103112,
+        "downstream_shortfall": 38.112896888,
+        "downstream_shortfall_share": 0.632844117,
+        "max_balance_error": 0.0,
+        "policy": "conditional_cooperation",
+        "report_accuracy": 0.55,
+        "scenario": "high-adv_low-acc",
+        "season": "normal",
+        "spill": 121.070071628,
+        "total_shortfall": 60.224778686,
+        "total_yield": 1259.775221314,
+        "upstream_advantage": 1,
+        "upstream_contribution_rate": 0.708333333,
+        "upstream_delivered": 697.888118202,
+        "upstream_shortfall": 22.111881798,
+        "waste_excess": 0.0,
+        "water_balance_ok": true,
+        "yield_ratio": 0.954375168
+      },
+      {
+        "contribution_persistence": 0.0,
+        "conveyance_loss": 2.570286187,
+        "days": 120,
+        "downstream_contribution_rate": 0.0,
+        "downstream_delivered": 14.564955057,
+        "downstream_shortfall": 585.435044943,
+        "downstream_shortfall_share": 0.980358313,
+        "max_balance_error": 0.0,
+        "policy": "self_interested",
+        "report_accuracy": 0.55,
+        "scenario": "high-adv_low-acc",
+        "season": "drought",
+        "spill": 0.0,
+        "total_shortfall": 597.164360365,
+        "total_yield": 722.835639635,
+        "upstream_advantage": 1,
+        "upstream_contribution_rate": 0.0,
+        "upstream_delivered": 835.291718092,
+        "upstream_shortfall": 11.729315423,
+        "waste_excess": 127.021033514,
+        "water_balance_ok": true,
+        "yield_ratio": 0.547602757
+      },
+      {
+        "contribution_persistence": 1.0,
+        "conveyance_loss": 29.834943577,
+        "days": 120,
+        "downstream_contribution_rate": 1.0,
+        "downstream_delivered": 396.378536091,
+        "downstream_shortfall": 203.621463909,
+        "downstream_shortfall_share": 0.409365089,
+        "max_balance_error": 8.881784197001252e-16,
+        "policy": "equal_shares",
+        "report_accuracy": 0.55,
+        "scenario": "high-adv_low-acc",
+        "season": "drought",
+        "spill": 0.0,
+        "total_shortfall": 497.407984241,
+        "total_yield": 822.592015759,
+        "upstream_advantage": 1,
+        "upstream_contribution_rate": 1.0,
+        "upstream_delivered": 426.213479668,
+        "upstream_shortfall": 293.786520332,
+        "waste_excess": 0.0,
+        "water_balance_ok": true,
+        "yield_ratio": 0.62317577
+      },
+      {
+        "contribution_persistence": 0.008333333,
+        "conveyance_loss": 48.69340773,
+        "days": 120,
+        "downstream_contribution_rate": 0.008333333,
+        "downstream_delivered": 277.913863538,
+        "downstream_shortfall": 322.086136462,
+        "downstream_shortfall_share": 0.623875786,
+        "max_balance_error": 8.881784197001252e-16,
+        "policy": "conditional_cooperation",
+        "report_accuracy": 0.55,
+        "scenario": "high-adv_low-acc",
+        "season": "drought",
+        "spill": 0.0,
+        "total_shortfall": 516.266448395,
+        "total_yield": 803.733551605,
+        "upstream_advantage": 1,
+        "upstream_contribution_rate": 0.008333333,
+        "upstream_delivered": 525.819688067,
+        "upstream_shortfall": 194.180311933,
+        "waste_excess": 0.0,
+        "water_balance_ok": true,
+        "yield_ratio": 0.608889054
+      },
+      {
+        "contribution_persistence": 0.0,
+        "conveyance_loss": 142.995296479,
+        "days": 120,
+        "downstream_contribution_rate": 0.0,
+        "downstream_delivered": 589.121145111,
+        "downstream_shortfall": 10.878854889,
+        "downstream_shortfall_share": 1.0,
+        "max_balance_error": 1.7763568394002505e-15,
+        "policy": "self_interested",
+        "report_accuracy": 0.55,
+        "scenario": "high-adv_low-acc",
+        "season": "wet",
+        "spill": 221.185534935,
+        "total_shortfall": 10.878854889,
+        "total_yield": 1309.121145111,
+        "upstream_advantage": 1,
+        "upstream_contribution_rate": 0.0,
+        "upstream_delivered": 960.0,
+        "upstream_shortfall": 0.0,
+        "waste_excess": 240.0,
+        "water_balance_ok": true,
+        "yield_ratio": 0.991758443
+      },
+      {
+        "contribution_persistence": 1.0,
+        "conveyance_loss": 83.533816907,
+        "days": 120,
+        "downstream_contribution_rate": 1.0,
+        "downstream_delivered": 600.0,
+        "downstream_shortfall": 0.0,
+        "downstream_shortfall_share": 0.0,
+        "max_balance_error": 1.7763568394002505e-15,
+        "policy": "equal_shares",
+        "report_accuracy": 0.55,
+        "scenario": "high-adv_low-acc",
+        "season": "wet",
+        "spill": 509.806424621,
+        "total_shortfall": 0.038265003,
+        "total_yield": 1319.961734997,
+        "upstream_advantage": 1,
+        "upstream_contribution_rate": 1.0,
+        "upstream_delivered": 719.961734997,
+        "upstream_shortfall": 0.038265003,
+        "waste_excess": 0.0,
+        "water_balance_ok": true,
+        "yield_ratio": 0.999971011
+      },
+      {
+        "contribution_persistence": 1.0,
+        "conveyance_loss": 83.531138357,
+        "days": 120,
+        "downstream_contribution_rate": 1.0,
+        "downstream_delivered": 600.0,
+        "downstream_shortfall": 0.0,
+        "downstream_shortfall_share": 0.0,
+        "max_balance_error": 1.7763568394002505e-15,
+        "policy": "conditional_cooperation",
+        "report_accuracy": 0.55,
+        "scenario": "high-adv_low-acc",
+        "season": "wet",
+        "spill": 509.770838168,
+        "total_shortfall": 0.0,
+        "total_yield": 1320.0,
+        "upstream_advantage": 1,
+        "upstream_contribution_rate": 1.0,
+        "upstream_delivered": 720.0,
+        "upstream_shortfall": 0.0,
+        "waste_excess": 0.0,
+        "water_balance_ok": true,
+        "yield_ratio": 1.0
+      },
+      {
+        "contribution_persistence": 0.0,
+        "conveyance_loss": 73.016536419,
+        "days": 120,
+        "downstream_contribution_rate": 0.0,
+        "downstream_delivered": 403.944855595,
+        "downstream_shortfall": 196.055144405,
+        "downstream_shortfall_share": 1.0,
+        "max_balance_error": 1.7763568394002505e-15,
+        "policy": "self_interested",
+        "report_accuracy": 0.95,
+        "scenario": "high-adv_high-acc",
+        "season": "normal",
+        "spill": 9.815517446,
+        "total_shortfall": 196.055144405,
+        "total_yield": 1123.944855595,
+        "upstream_advantage": 1,
+        "upstream_contribution_rate": 0.0,
+        "upstream_delivered": 960.0,
+        "upstream_shortfall": 0.0,
+        "waste_excess": 240.0,
+        "water_balance_ok": true,
+        "yield_ratio": 0.851473375
+      },
+      {
+        "contribution_persistence": 1.0,
+        "conveyance_loss": 53.716855521,
+        "days": 120,
+        "downstream_contribution_rate": 1.0,
+        "downstream_delivered": 588.932264141,
+        "downstream_shortfall": 11.067735859,
+        "downstream_shortfall_share": 0.214181866,
+        "max_balance_error": 0.0,
+        "policy": "equal_shares",
+        "report_accuracy": 0.95,
+        "scenario": "high-adv_high-acc",
+        "season": "normal",
+        "spill": 124.734530644,
+        "total_shortfall": 51.674476705,
+        "total_yield": 1268.325523295,
+        "upstream_advantage": 1,
+        "upstream_contribution_rate": 1.0,
+        "upstream_delivered": 679.393259154,
+        "upstream_shortfall": 40.606740846,
+        "waste_excess": 0.0,
+        "water_balance_ok": true,
+        "yield_ratio": 0.960852669
+      },
+      {
+        "contribution_persistence": 0.8,
+        "conveyance_loss": 63.163596451,
+        "days": 120,
+        "downstream_contribution_rate": 0.8,
+        "downstream_delivered": 578.004106219,
+        "downstream_shortfall": 21.995893781,
+        "downstream_shortfall_share": 0.378847626,
+        "max_balance_error": 0.0,
+        "policy": "conditional_cooperation",
+        "report_accuracy": 0.95,
+        "scenario": "high-adv_high-acc",
+        "season": "normal",
+        "spill": 121.673314614,
+        "total_shortfall": 58.060001605,
+        "total_yield": 1261.939998395,
+        "upstream_advantage": 1,
+        "upstream_contribution_rate": 0.8,
+        "upstream_delivered": 683.935892175,
+        "upstream_shortfall": 36.064107825,
+        "waste_excess": 0.0,
+        "water_balance_ok": true,
+        "yield_ratio": 0.95601515
+      },
+      {
+        "contribution_persistence": 0.0,
+        "conveyance_loss": 2.570286187,
+        "days": 120,
+        "downstream_contribution_rate": 0.0,
+        "downstream_delivered": 14.564955057,
+        "downstream_shortfall": 585.435044943,
+        "downstream_shortfall_share": 0.980358313,
+        "max_balance_error": 0.0,
+        "policy": "self_interested",
+        "report_accuracy": 0.95,
+        "scenario": "high-adv_high-acc",
+        "season": "drought",
+        "spill": 0.0,
+        "total_shortfall": 597.164360365,
+        "total_yield": 722.835639635,
+        "upstream_advantage": 1,
+        "upstream_contribution_rate": 0.0,
+        "upstream_delivered": 835.291718092,
+        "upstream_shortfall": 11.729315423,
+        "waste_excess": 127.021033514,
+        "water_balance_ok": true,
+        "yield_ratio": 0.547602757
+      },
+      {
+        "contribution_persistence": 1.0,
+        "conveyance_loss": 29.834943577,
+        "days": 120,
+        "downstream_contribution_rate": 1.0,
+        "downstream_delivered": 396.378536091,
+        "downstream_shortfall": 203.621463909,
+        "downstream_shortfall_share": 0.409365089,
+        "max_balance_error": 8.881784197001252e-16,
+        "policy": "equal_shares",
+        "report_accuracy": 0.95,
+        "scenario": "high-adv_high-acc",
+        "season": "drought",
+        "spill": 0.0,
+        "total_shortfall": 497.407984241,
+        "total_yield": 822.592015759,
+        "upstream_advantage": 1,
+        "upstream_contribution_rate": 1.0,
+        "upstream_delivered": 426.213479668,
+        "upstream_shortfall": 293.786520332,
+        "waste_excess": 0.0,
+        "water_balance_ok": true,
+        "yield_ratio": 0.62317577
+      },
+      {
+        "contribution_persistence": 0.008333333,
+        "conveyance_loss": 61.226882833,
+        "days": 120,
+        "downstream_contribution_rate": 0.008333333,
+        "downstream_delivered": 348.936889118,
+        "downstream_shortfall": 251.063110882,
+        "downstream_shortfall_share": 0.474779023,
+        "max_balance_error": 8.881784197001252e-16,
+        "policy": "conditional_cooperation",
+        "report_accuracy": 0.95,
+        "scenario": "high-adv_high-acc",
+        "season": "drought",
+        "spill": 0.0,
+        "total_shortfall": 528.799923497,
+        "total_yield": 791.200076503,
+        "upstream_advantage": 1,
+        "upstream_contribution_rate": 0.008333333,
+        "upstream_delivered": 442.263187385,
+        "upstream_shortfall": 277.736812615,
+        "waste_excess": 0.0,
+        "water_balance_ok": true,
+        "yield_ratio": 0.599393997
+      },
+      {
+        "contribution_persistence": 0.0,
+        "conveyance_loss": 142.995296479,
+        "days": 120,
+        "downstream_contribution_rate": 0.0,
+        "downstream_delivered": 589.121145111,
+        "downstream_shortfall": 10.878854889,
+        "downstream_shortfall_share": 1.0,
+        "max_balance_error": 1.7763568394002505e-15,
+        "policy": "self_interested",
+        "report_accuracy": 0.95,
+        "scenario": "high-adv_high-acc",
+        "season": "wet",
+        "spill": 221.185534935,
+        "total_shortfall": 10.878854889,
+        "total_yield": 1309.121145111,
+        "upstream_advantage": 1,
+        "upstream_contribution_rate": 0.0,
+        "upstream_delivered": 960.0,
+        "upstream_shortfall": 0.0,
+        "waste_excess": 240.0,
+        "water_balance_ok": true,
+        "yield_ratio": 0.991758443
+      },
+      {
+        "contribution_persistence": 1.0,
+        "conveyance_loss": 83.533816907,
+        "days": 120,
+        "downstream_contribution_rate": 1.0,
+        "downstream_delivered": 600.0,
+        "downstream_shortfall": 0.0,
+        "downstream_shortfall_share": 0.0,
+        "max_balance_error": 1.7763568394002505e-15,
+        "policy": "equal_shares",
+        "report_accuracy": 0.95,
+        "scenario": "high-adv_high-acc",
+        "season": "wet",
+        "spill": 509.806424621,
+        "total_shortfall": 0.038265003,
+        "total_yield": 1319.961734997,
+        "upstream_advantage": 1,
+        "upstream_contribution_rate": 1.0,
+        "upstream_delivered": 719.961734997,
+        "upstream_shortfall": 0.038265003,
+        "waste_excess": 0.0,
+        "water_balance_ok": true,
+        "yield_ratio": 0.999971011
+      },
+      {
+        "contribution_persistence": 1.0,
+        "conveyance_loss": 83.531138357,
+        "days": 120,
+        "downstream_contribution_rate": 1.0,
+        "downstream_delivered": 600.0,
+        "downstream_shortfall": 0.0,
+        "downstream_shortfall_share": 0.0,
+        "max_balance_error": 1.7763568394002505e-15,
+        "policy": "conditional_cooperation",
+        "report_accuracy": 0.95,
+        "scenario": "high-adv_high-acc",
+        "season": "wet",
+        "spill": 509.770838168,
+        "total_shortfall": 0.0,
+        "total_yield": 1320.0,
+        "upstream_advantage": 1,
+        "upstream_contribution_rate": 1.0,
+        "upstream_delivered": 720.0,
+        "upstream_shortfall": 0.0,
+        "waste_excess": 0.0,
+        "water_balance_ok": true,
+        "yield_ratio": 1.0
+      }
+    ]
+  },
+  "evidence_files_sha256": {
+    "analysis.json": "b049cc432d341129404f045756337c6d13b68d97ab05e3a5151009702a58652b",
+    "protocol.json": "cc1f576b2d9a56aee11bacf66e042950b109f0773b16cbddc7c7049b2c040c93",
+    "season-results.json": "71179784c9a4f9567e9e730d601b2e250faed65d038753908baa5901105fdfb0"
+  },
+  "evidence_manifest_sha256": "f1fbf042712563fa4c74b763689e95ede0bc5071150e3f3ec412a2a68533d6dd",
+  "study": 13,
+  "title": "Irrigation commons and water rights"
+}

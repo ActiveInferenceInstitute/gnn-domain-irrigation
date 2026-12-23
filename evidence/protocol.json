@@ -1,0 +1,77 @@
+{
+  "accounting": "inflow = upstream withdrawal + conveyance loss + downstream available; downstream available = withdrawal + unused spill; conveyance loss = (inflow-upstream withdrawal) * effective loss rate",
+  "date": "2026-12-22",
+  "gate_checks": "water balance closes every day; downstream shortfall in known drought stress case is lower under equal shares than self-interested policy",
+  "limitations": [
+    "Synthetic two-user canal; not calibrated to a real watershed.",
+    "Preferences and maintenance effects are modeled, not estimated from field data.",
+    "Three synthetic seasons and four reporting-accuracy/advantage scenarios only."
+  ],
+  "policy_definitions": {
+    "conditional_cooperation": "upstream restrains to fair share when noisy downstream-shortage signal is 1 else takes need_upstream; both contribute maintenance on day 0 and after a previous fair day (withdrawal <= 0.5*inflow+0.25 and downstream shortfall <=0.5)",
+    "equal_shares": "upstream withdraws min(inflow, need_upstream, 0.5*inflow); both users contribute maintenance every day",
+    "self_interested": "upstream withdraws min(inflow, need_upstream + advantage_bonus*advantage); downstream takes min(available, need_downstream); no maintenance"
+  },
+  "release_boundary": "Local exploratory synthetic canal pilot only. No remote writes, publication, merge or deposit. No real watershed calibration claim.",
+  "schema": "irrigation-pilot-protocol/v1",
+  "study": "Deferred Study 13: Irrigation commons and water rights",
+  "synthetic_input": {
+    "base_conveyance_loss": 0.15,
+    "days_per_season": 120,
+    "maintenance_loss_reduction_each": 0.04,
+    "minimum_loss": 0.07,
+    "needs": {
+      "downstream": 5.0,
+      "upstream": 6.0
+    },
+    "policies": [
+      "self_interested",
+      "equal_shares",
+      "conditional_cooperation"
+    ],
+    "scenarios": [
+      {
+        "label": "low-adv_low-acc",
+        "report_accuracy": 0.55,
+        "upstream_advantage": 0
+      },
+      {
+        "label": "low-adv_high-acc",
+        "report_accuracy": 0.95,
+        "upstream_advantage": 0
+      },
+      {
+        "label": "high-adv_low-acc",
+        "report_accuracy": 0.55,
+        "upstream_advantage": 1
+      },
+      {
+        "label": "high-adv_high-acc",
+        "report_accuracy": 0.95,
+        "upstream_advantage": 1
+      }
+    ],
+    "seasons": [
+      {
+        "amplitude": 2.0,
+        "label": "normal",
+        "mean_inflow": 12.0,
+        "seed": 13100
+      },
+      {
+        "amplitude": 1.2,
+        "label": "drought",
+        "mean_inflow": 7.0,
+        "seed": 13200
+      },
+      {
+        "amplitude": 2.5,
+        "label": "wet",
+        "mean_inflow": 16.0,
+        "seed": 13300
+      }
+    ],
+    "seed_note": "deterministic seeds in SEASONS; inflow = mean + 2*sin(2*pi*day/60) + seeded normal noise, floor 1.0",
+    "upstream_advantage_claim_bonus": 2.0
+  }
+}

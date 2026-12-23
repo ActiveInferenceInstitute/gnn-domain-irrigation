@@ -1,0 +1,33 @@
+paper:
+  title: "Irrigation commons and water rights: what keeps downstream users in a shared system?"
+  cover:
+    image: docs/manuscript/figures/cover.png
+    alt: "Graphical abstract. What keeps downstream users in a shared system?. 36 season rows; all water balances close (max residual 1.776e-15). Known drought stress: equal-shares downstream shortfall is below Under low advantage, self-interested downstream shortfall is 180.2 vs 71.6. Scope: Publish a simulation of rule changes informed by field games. Separate physical scarcity from beliefs about compliance. Report the distribution of outcomes under multiple equity criteria."
+  frontmatter:
+  - 00a_plate.md
+  - 00b_plate.md
+  - 00c_plate.md
+  - 00d_plate.md
+authors:
+- name: Daniel Ari Friedman
+  affiliation: Active Inference Institute
+  email: daniel@activeinference.institute
+  orcid: 0000-0001-6232-9096
+publication:
+  release_status: unreleased
+metadata:
+  language: en
+manuscript_dir: docs/manuscript
+rendering:
+  section_breaks: false
+  figure_height_fraction: 0.59
+  front_matter_figure_height_fraction: 0.64
+  cover_height_fraction: 0.51
+  include_date: false
+render:
+  formats:
+    pdf: true
+    html: true
+    slides: false
+    docx: false
+    epub: false
