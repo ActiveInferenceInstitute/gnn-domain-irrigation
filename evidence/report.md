@@ -1,6 +1,6 @@
 # Irrigation commons and water rights pilot
 
-Local exploratory synthetic canal study for Deferred Study 13. No remote write or public release occurred.
+Local exploratory synthetic canal study for GNN Research Study 13. No remote write or public release occurred.
 
 ## Gate checks
 

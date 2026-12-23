@@ -45,7 +45,7 @@ def sha256_file(path: Path) -> str:
 def collect_protocol() -> dict[str, Any]:
     return {
         "schema": "irrigation-pilot-protocol/v1",
-        "study": "Deferred Study 13: Irrigation commons and water rights",
+        "study": "GNN Research Study 13: Irrigation commons and water rights",
         "date": "2026-12-22",
         "release_boundary": "Local exploratory synthetic canal pilot only. No remote writes, publication, merge or deposit. No real watershed calibration claim.",
         "synthetic_input": {
@@ -209,7 +209,7 @@ def write_report(path: Path, analysis: dict[str, Any]) -> None:
     lines = [
         "# Irrigation commons and water rights pilot",
         "",
-        "Local exploratory synthetic canal study for Deferred Study 13. No remote write or public release occurred.",
+        "Local exploratory synthetic canal study for GNN Research Study 13. No remote write or public release occurred.",
         "",
         "## Gate checks",
         "",

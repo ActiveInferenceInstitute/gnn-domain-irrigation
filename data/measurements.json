@@ -601,7 +601,7 @@
       },
       "release_boundary": "Local exploratory synthetic canal pilot only. No remote writes, publication, merge or deposit. No real watershed calibration claim.",
       "schema": "irrigation-pilot-protocol/v1",
-      "study": "Deferred Study 13: Irrigation commons and water rights",
+      "study": "GNN Research Study 13: Irrigation commons and water rights",
       "synthetic_input": {
         "base_conveyance_loss": 0.15,
         "days_per_season": 120,
@@ -1531,10 +1531,10 @@
   },
   "evidence_files_sha256": {
     "analysis.json": "b049cc432d341129404f045756337c6d13b68d97ab05e3a5151009702a58652b",
-    "protocol.json": "cc1f576b2d9a56aee11bacf66e042950b109f0773b16cbddc7c7049b2c040c93",
+    "protocol.json": "14ae00ef14527f0d5594862dc59b6abca23bad14701c85e895a53a0f1477bb59",
     "season-results.json": "71179784c9a4f9567e9e730d601b2e250faed65d038753908baa5901105fdfb0"
   },
-  "evidence_manifest_sha256": "f1fbf042712563fa4c74b763689e95ede0bc5071150e3f3ec412a2a68533d6dd",
+  "evidence_manifest_sha256": "621f8f6b97c6bed9e306d6486d5ee84c69d18582450c46ffb343fd3c63a679ac",
   "study": 13,
   "title": "Irrigation commons and water rights"
 }

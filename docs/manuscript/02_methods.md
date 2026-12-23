@@ -16,6 +16,6 @@
   improves with reporting accuracy but contributes less consistently
   (0.57–0.60). Yield ratios differ only slightly (0.7969–0.8613) while
   distributional shortfall differs sharply.
-- **Deferred:** real watershed calibration, field-game preferences, real
+- **Out of scope:** real watershed calibration, field-game preferences, real
   allocation/flow data and equity weights. Synthetic protocol only.
 - **Boundary:** no remote/public/archive action; original receipts preserved.
