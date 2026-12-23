@@ -4,7 +4,7 @@
 
 Daniel Ari Friedman · Active Inference Institute · [daniel@activeinference.institute](mailto:daniel@activeinference.institute)
 
-**Preprint** · [DOI 10.5281/zenodo.25580007](https://doi.org/10.5281/zenodo.25580007) · [Concept DOI 10.5281/zenodo.25580006](https://doi.org/10.5281/zenodo.25580006) · [Zenodo record 25580007](https://zenodo.org/records/25580007) · [Source release v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-domain-irrigation/releases/tag/v2026.12.23) · [Offline HTML](paper/gnn-domain-irrigation.html) · [Source on main](https://github.com/ActiveInferenceInstitute/gnn-domain-irrigation/tree/main)
+**Preprint** · [DOI 10.5281/zenodo.25580007](https://doi.org/10.5281/zenodo.25580007) · [Concept DOI 10.5281/zenodo.25580006](https://doi.org/10.5281/zenodo.25580006) · [Zenodo record 25580007](https://zenodo.org/records/25580007) · [alphaXiv AI Track discussion](https://www.alphaxiv.org/abs/2612.irrigation-commons-downstream-water-rights) · [Source release v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-domain-irrigation/releases/tag/v2026.12.23) · [Offline HTML](paper/gnn-domain-irrigation.html) · [Source on main](https://github.com/ActiveInferenceInstitute/gnn-domain-irrigation/tree/main)
 
 **Status: published research preprint; DOI [10.5281/zenodo.25580007](https://doi.org/10.5281/zenodo.25580007) · Source release [v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-domain-irrigation/tree/v2026.12.23).** Publication-ready manuscript for Irrigation commons and water rights in the Active Inference Institute GNN domain series, with the verified pilot code, pinned evidence, tests, historical receipt, six-chapter manuscript and tracked PDF, HTML and offline receipt.
 
