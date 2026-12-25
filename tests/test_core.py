@@ -65,19 +65,24 @@ class IrrigationCoreTests(unittest.TestCase):
     def test_water_components_sum_to_inflow(self):
         season = SEASONS[2]
         scenario = SCENARIOS[3]
+        # Independently derive the season's total inflow from the same series the
+        # simulator consumes. Each day satisfies
+        # inflow = upstream_delivered + conveyance_loss + downstream_delivered + spill,
+        # so the seasonal accounting components must sum to this total.
+        expected_inflow = sum(inflow_series(season))
         for policy in POLICIES:
-            result = run_season(season, scenario, policy).metrics
-            total = (
-                result["upstream_delivered"]
-                + result["conveyance_loss"]
-                + result["downstream_delivered"]
-                + result["spill"]
-            )
-            # upstream_delivered and downstream_delivered are withdrawals/delivered flow, capped by needs for downstream;
-            # downstream unused flow is spill and available = delivered + spill, so total equals total inflow.
-            self.assertGreater(result["upstream_delivered"], 0)
-            self.assertGreaterEqual(total, 0)
-            self.assertTrue(result["water_balance_ok"])
+            with self.subTest(policy=policy):
+                result = run_season(season, scenario, policy).metrics
+                total = (
+                    result["upstream_delivered"]
+                    + result["conveyance_loss"]
+                    + result["downstream_delivered"]
+                    + result["spill"]
+                )
+                self.assertGreater(result["upstream_delivered"], 0)
+                self.assertAlmostEqual(total, expected_inflow, places=6)
+                self.assertLess(result["max_balance_error"], 1e-9)
+                self.assertTrue(result["water_balance_ok"])
 
 
 if __name__ == "__main__":
