@@ -1,12 +1,12 @@
 {
   "code_files": {
     "irrigation_study/__init__.py": "536de43de9611c26efb4ae8056d52e3c45aa55388c65cf0cf7dffd350216e71e",
-    "irrigation_study/core.py": "fce96caeb94cdd2ca8f612471e1128e600773f11d7a1aa5e2d6ada6efaabfa25",
+    "irrigation_study/core.py": "1f0d8ff84cbe70c21e798386b975904774d2f5dff5ce2cdfdb28fbd3721f64b3",
     "irrigation_study/study.py": "10a32e9c9bb5abe14cf6cc0285ed0eb726940ef81bd52219fb42de7b8e4fd716",
     "run.sh": "4208ff243f2e1d4ba5340ce266dc51964fe689d75bc5274e59f42972922b0aaf",
-    "tests/test_core.py": "791c5d8f811efcf2d18cd60fa36ce67dd9b91aa0c2f51bdc2df089e87e51178e",
+    "tests/test_core.py": "ce870aaf61a0483bafabe2d286f6dc9b6d8ec8707e7bcae3dd09162606621513",
     "tests/test_publication.py": "960326fd891588f249f489acbff408ec585b7184250c788f7b90043621d8b722",
     "tests/test_study.py": "abac6b19765d8b35dfc354645d41b33c42fbbead4c8e4f274f90e693282d7b56"
   },
-  "manifest_sha256": "bc68499a06157fde76949b1d1cdadec15534b92fae17e22cac01574db83d3dc4"
+  "manifest_sha256": "33269d16cf3b95d9fed54c7d72b7ed7865088c575264a8bebbfdd71f20ca282c"
 }

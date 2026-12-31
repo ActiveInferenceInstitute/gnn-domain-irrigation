@@ -61,6 +61,7 @@ def run_season(season: dict, scenario: dict, policy: str) -> SeasonResult:
     previous_fair = True
     total_yield = 0.0
     upstream_delivered = 0.0
+    upstream_withdrawn = 0.0
     downstream_delivered = 0.0
     upstream_shortfall = 0.0
     downstream_shortfall = 0.0
@@ -102,7 +103,8 @@ def run_season(season: dict, scenario: dict, policy: str) -> SeasonResult:
         down_short = max(0.0, NEED_DOWNSTREAM - y)
         waste = max(0.0, x - NEED_UPSTREAM)
         total_yield += up_used + y
-        upstream_delivered += x
+        upstream_delivered += up_used
+        upstream_withdrawn += x
         downstream_delivered += y
         upstream_shortfall += up_short
         downstream_shortfall += down_short
@@ -117,6 +119,7 @@ def run_season(season: dict, scenario: dict, policy: str) -> SeasonResult:
             "total_yield": round(total_yield, 9),
             "yield_ratio": round(total_yield / total_need, 9),
             "upstream_delivered": round(upstream_delivered, 9),
+            "upstream_withdrawn": round(upstream_withdrawn, 9),
             "downstream_delivered": round(downstream_delivered, 9),
             "upstream_shortfall": round(upstream_shortfall, 9),
             "downstream_shortfall": round(downstream_shortfall, 9),

@@ -683,6 +683,7 @@
         "upstream_contribution_rate": 0.0,
         "upstream_delivered": 720.0,
         "upstream_shortfall": 0.0,
+        "upstream_withdrawn": 720.0,
         "waste_excess": 0.0,
         "water_balance_ok": true,
         "yield_ratio": 0.95210685
@@ -707,6 +708,7 @@
         "upstream_contribution_rate": 1.0,
         "upstream_delivered": 679.393259154,
         "upstream_shortfall": 40.606740846,
+        "upstream_withdrawn": 679.393259154,
         "waste_excess": 0.0,
         "water_balance_ok": true,
         "yield_ratio": 0.960852669
@@ -731,6 +733,7 @@
         "upstream_contribution_rate": 0.708333333,
         "upstream_delivered": 697.888118202,
         "upstream_shortfall": 22.111881798,
+        "upstream_withdrawn": 697.888118202,
         "waste_excess": 0.0,
         "water_balance_ok": true,
         "yield_ratio": 0.954375168
@@ -755,6 +758,7 @@
         "upstream_contribution_rate": 0.0,
         "upstream_delivered": 708.270684577,
         "upstream_shortfall": 11.729315423,
+        "upstream_withdrawn": 708.270684577,
         "waste_excess": 0.0,
         "water_balance_ok": true,
         "yield_ratio": 0.629396605
@@ -779,6 +783,7 @@
         "upstream_contribution_rate": 1.0,
         "upstream_delivered": 426.213479668,
         "upstream_shortfall": 293.786520332,
+        "upstream_withdrawn": 426.213479668,
         "waste_excess": 0.0,
         "water_balance_ok": true,
         "yield_ratio": 0.62317577
@@ -803,6 +808,7 @@
         "upstream_contribution_rate": 0.008333333,
         "upstream_delivered": 525.819688067,
         "upstream_shortfall": 194.180311933,
+        "upstream_withdrawn": 525.819688067,
         "waste_excess": 0.0,
         "water_balance_ok": true,
         "yield_ratio": 0.608889054
@@ -827,6 +833,7 @@
         "upstream_contribution_rate": 0.0,
         "upstream_delivered": 720.0,
         "upstream_shortfall": 0.0,
+        "upstream_withdrawn": 720.0,
         "waste_excess": 0.0,
         "water_balance_ok": true,
         "yield_ratio": 1.0
@@ -851,6 +858,7 @@
         "upstream_contribution_rate": 1.0,
         "upstream_delivered": 719.961734997,
         "upstream_shortfall": 0.038265003,
+        "upstream_withdrawn": 719.961734997,
         "waste_excess": 0.0,
         "water_balance_ok": true,
         "yield_ratio": 0.999971011
@@ -875,6 +883,7 @@
         "upstream_contribution_rate": 1.0,
         "upstream_delivered": 720.0,
         "upstream_shortfall": 0.0,
+        "upstream_withdrawn": 720.0,
         "waste_excess": 0.0,
         "water_balance_ok": true,
         "yield_ratio": 1.0
@@ -899,6 +908,7 @@
         "upstream_contribution_rate": 0.0,
         "upstream_delivered": 720.0,
         "upstream_shortfall": 0.0,
+        "upstream_withdrawn": 720.0,
         "waste_excess": 0.0,
         "water_balance_ok": true,
         "yield_ratio": 0.95210685
@@ -923,6 +933,7 @@
         "upstream_contribution_rate": 1.0,
         "upstream_delivered": 679.393259154,
         "upstream_shortfall": 40.606740846,
+        "upstream_withdrawn": 679.393259154,
         "waste_excess": 0.0,
         "water_balance_ok": true,
         "yield_ratio": 0.960852669
@@ -947,6 +958,7 @@
         "upstream_contribution_rate": 0.8,
         "upstream_delivered": 683.935892175,
         "upstream_shortfall": 36.064107825,
+        "upstream_withdrawn": 683.935892175,
         "waste_excess": 0.0,
         "water_balance_ok": true,
         "yield_ratio": 0.95601515
@@ -971,6 +983,7 @@
         "upstream_contribution_rate": 0.0,
         "upstream_delivered": 708.270684577,
         "upstream_shortfall": 11.729315423,
+        "upstream_withdrawn": 708.270684577,
         "waste_excess": 0.0,
         "water_balance_ok": true,
         "yield_ratio": 0.629396605
@@ -995,6 +1008,7 @@
         "upstream_contribution_rate": 1.0,
         "upstream_delivered": 426.213479668,
         "upstream_shortfall": 293.786520332,
+        "upstream_withdrawn": 426.213479668,
         "waste_excess": 0.0,
         "water_balance_ok": true,
         "yield_ratio": 0.62317577
@@ -1019,6 +1033,7 @@
         "upstream_contribution_rate": 0.008333333,
         "upstream_delivered": 442.263187385,
         "upstream_shortfall": 277.736812615,
+        "upstream_withdrawn": 442.263187385,
         "waste_excess": 0.0,
         "water_balance_ok": true,
         "yield_ratio": 0.599393997
@@ -1043,6 +1058,7 @@
         "upstream_contribution_rate": 0.0,
         "upstream_delivered": 720.0,
         "upstream_shortfall": 0.0,
+        "upstream_withdrawn": 720.0,
         "waste_excess": 0.0,
         "water_balance_ok": true,
         "yield_ratio": 1.0
@@ -1067,6 +1083,7 @@
         "upstream_contribution_rate": 1.0,
         "upstream_delivered": 719.961734997,
         "upstream_shortfall": 0.038265003,
+        "upstream_withdrawn": 719.961734997,
         "waste_excess": 0.0,
         "water_balance_ok": true,
         "yield_ratio": 0.999971011
@@ -1091,6 +1108,7 @@
         "upstream_contribution_rate": 1.0,
         "upstream_delivered": 720.0,
         "upstream_shortfall": 0.0,
+        "upstream_withdrawn": 720.0,
         "waste_excess": 0.0,
         "water_balance_ok": true,
         "yield_ratio": 1.0
@@ -1113,8 +1131,9 @@
         "total_yield": 1123.944855595,
         "upstream_advantage": 1,
         "upstream_contribution_rate": 0.0,
-        "upstream_delivered": 960.0,
+        "upstream_delivered": 720.0,
         "upstream_shortfall": 0.0,
+        "upstream_withdrawn": 960.0,
         "waste_excess": 240.0,
         "water_balance_ok": true,
         "yield_ratio": 0.851473375
@@ -1139,6 +1158,7 @@
         "upstream_contribution_rate": 1.0,
         "upstream_delivered": 679.393259154,
         "upstream_shortfall": 40.606740846,
+        "upstream_withdrawn": 679.393259154,
         "waste_excess": 0.0,
         "water_balance_ok": true,
         "yield_ratio": 0.960852669
@@ -1163,6 +1183,7 @@
         "upstream_contribution_rate": 0.708333333,
         "upstream_delivered": 697.888118202,
         "upstream_shortfall": 22.111881798,
+        "upstream_withdrawn": 697.888118202,
         "waste_excess": 0.0,
         "water_balance_ok": true,
         "yield_ratio": 0.954375168
@@ -1185,8 +1206,9 @@
         "total_yield": 722.835639635,
         "upstream_advantage": 1,
         "upstream_contribution_rate": 0.0,
-        "upstream_delivered": 835.291718092,
+        "upstream_delivered": 708.270684577,
         "upstream_shortfall": 11.729315423,
+        "upstream_withdrawn": 835.291718092,
         "waste_excess": 127.021033514,
         "water_balance_ok": true,
         "yield_ratio": 0.547602757
@@ -1211,6 +1233,7 @@
         "upstream_contribution_rate": 1.0,
         "upstream_delivered": 426.213479668,
         "upstream_shortfall": 293.786520332,
+        "upstream_withdrawn": 426.213479668,
         "waste_excess": 0.0,
         "water_balance_ok": true,
         "yield_ratio": 0.62317577
@@ -1235,6 +1258,7 @@
         "upstream_contribution_rate": 0.008333333,
         "upstream_delivered": 525.819688067,
         "upstream_shortfall": 194.180311933,
+        "upstream_withdrawn": 525.819688067,
         "waste_excess": 0.0,
         "water_balance_ok": true,
         "yield_ratio": 0.608889054
@@ -1257,8 +1281,9 @@
         "total_yield": 1309.121145111,
         "upstream_advantage": 1,
         "upstream_contribution_rate": 0.0,
-        "upstream_delivered": 960.0,
+        "upstream_delivered": 720.0,
         "upstream_shortfall": 0.0,
+        "upstream_withdrawn": 960.0,
         "waste_excess": 240.0,
         "water_balance_ok": true,
         "yield_ratio": 0.991758443
@@ -1283,6 +1308,7 @@
         "upstream_contribution_rate": 1.0,
         "upstream_delivered": 719.961734997,
         "upstream_shortfall": 0.038265003,
+        "upstream_withdrawn": 719.961734997,
         "waste_excess": 0.0,
         "water_balance_ok": true,
         "yield_ratio": 0.999971011
@@ -1307,6 +1333,7 @@
         "upstream_contribution_rate": 1.0,
         "upstream_delivered": 720.0,
         "upstream_shortfall": 0.0,
+        "upstream_withdrawn": 720.0,
         "waste_excess": 0.0,
         "water_balance_ok": true,
         "yield_ratio": 1.0
@@ -1329,8 +1356,9 @@
         "total_yield": 1123.944855595,
         "upstream_advantage": 1,
         "upstream_contribution_rate": 0.0,
-        "upstream_delivered": 960.0,
+        "upstream_delivered": 720.0,
         "upstream_shortfall": 0.0,
+        "upstream_withdrawn": 960.0,
         "waste_excess": 240.0,
         "water_balance_ok": true,
         "yield_ratio": 0.851473375
@@ -1355,6 +1383,7 @@
         "upstream_contribution_rate": 1.0,
         "upstream_delivered": 679.393259154,
         "upstream_shortfall": 40.606740846,
+        "upstream_withdrawn": 679.393259154,
         "waste_excess": 0.0,
         "water_balance_ok": true,
         "yield_ratio": 0.960852669
@@ -1379,6 +1408,7 @@
         "upstream_contribution_rate": 0.8,
         "upstream_delivered": 683.935892175,
         "upstream_shortfall": 36.064107825,
+        "upstream_withdrawn": 683.935892175,
         "waste_excess": 0.0,
         "water_balance_ok": true,
         "yield_ratio": 0.95601515
@@ -1401,8 +1431,9 @@
         "total_yield": 722.835639635,
         "upstream_advantage": 1,
         "upstream_contribution_rate": 0.0,
-        "upstream_delivered": 835.291718092,
+        "upstream_delivered": 708.270684577,
         "upstream_shortfall": 11.729315423,
+        "upstream_withdrawn": 835.291718092,
         "waste_excess": 127.021033514,
         "water_balance_ok": true,
         "yield_ratio": 0.547602757
@@ -1427,6 +1458,7 @@
         "upstream_contribution_rate": 1.0,
         "upstream_delivered": 426.213479668,
         "upstream_shortfall": 293.786520332,
+        "upstream_withdrawn": 426.213479668,
         "waste_excess": 0.0,
         "water_balance_ok": true,
         "yield_ratio": 0.62317577
@@ -1451,6 +1483,7 @@
         "upstream_contribution_rate": 0.008333333,
         "upstream_delivered": 442.263187385,
         "upstream_shortfall": 277.736812615,
+        "upstream_withdrawn": 442.263187385,
         "waste_excess": 0.0,
         "water_balance_ok": true,
         "yield_ratio": 0.599393997
@@ -1473,8 +1506,9 @@
         "total_yield": 1309.121145111,
         "upstream_advantage": 1,
         "upstream_contribution_rate": 0.0,
-        "upstream_delivered": 960.0,
+        "upstream_delivered": 720.0,
         "upstream_shortfall": 0.0,
+        "upstream_withdrawn": 960.0,
         "waste_excess": 240.0,
         "water_balance_ok": true,
         "yield_ratio": 0.991758443
@@ -1499,6 +1533,7 @@
         "upstream_contribution_rate": 1.0,
         "upstream_delivered": 719.961734997,
         "upstream_shortfall": 0.038265003,
+        "upstream_withdrawn": 719.961734997,
         "waste_excess": 0.0,
         "water_balance_ok": true,
         "yield_ratio": 0.999971011
@@ -1523,6 +1558,7 @@
         "upstream_contribution_rate": 1.0,
         "upstream_delivered": 720.0,
         "upstream_shortfall": 0.0,
+        "upstream_withdrawn": 720.0,
         "waste_excess": 0.0,
         "water_balance_ok": true,
         "yield_ratio": 1.0
@@ -1532,9 +1568,9 @@
   "evidence_files_sha256": {
     "analysis.json": "b049cc432d341129404f045756337c6d13b68d97ab05e3a5151009702a58652b",
     "protocol.json": "14ae00ef14527f0d5594862dc59b6abca23bad14701c85e895a53a0f1477bb59",
-    "season-results.json": "71179784c9a4f9567e9e730d601b2e250faed65d038753908baa5901105fdfb0"
+    "season-results.json": "a7e244c13fe20bc61d261e7cdb6e0f73f8e4063e0737e5b9b0d9136ea8a41071"
   },
-  "evidence_manifest_sha256": "bc68499a06157fde76949b1d1cdadec15534b92fae17e22cac01574db83d3dc4",
+  "evidence_manifest_sha256": "33269d16cf3b95d9fed54c7d72b7ed7865088c575264a8bebbfdd71f20ca282c",
   "study": 13,
   "title": "Irrigation commons and water rights"
 }

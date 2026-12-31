@@ -1,12 +1,12 @@
 {
   "code_files": {
     "irrigation_study/__init__.py": "536de43de9611c26efb4ae8056d52e3c45aa55388c65cf0cf7dffd350216e71e",
-    "irrigation_study/core.py": "fce96caeb94cdd2ca8f612471e1128e600773f11d7a1aa5e2d6ada6efaabfa25",
-    "irrigation_study/study.py": "d7e84be8f46a8b9e9325e1d8bcc8a7390e69d2024a9f1f0a39fe47e04a2ce7c8",
+    "irrigation_study/core.py": "1f0d8ff84cbe70c21e798386b975904774d2f5dff5ce2cdfdb28fbd3721f64b3",
+    "irrigation_study/study.py": "10a32e9c9bb5abe14cf6cc0285ed0eb726940ef81bd52219fb42de7b8e4fd716",
     "run.sh": "4208ff243f2e1d4ba5340ce266dc51964fe689d75bc5274e59f42972922b0aaf",
-    "tests/test_core.py": "791c5d8f811efcf2d18cd60fa36ce67dd9b91aa0c2f51bdc2df089e87e51178e",
+    "tests/test_core.py": "ce870aaf61a0483bafabe2d286f6dc9b6d8ec8707e7bcae3dd09162606621513",
     "tests/test_publication.py": "960326fd891588f249f489acbff408ec585b7184250c788f7b90043621d8b722",
-    "tests/test_study.py": "082fdb7b84b3e8835609a9850914122210aa7e11c20b8d543edaa56c941c6d1a"
+    "tests/test_study.py": "abac6b19765d8b35dfc354645d41b33c42fbbead4c8e4f274f90e693282d7b56"
   },
   "created_by": "irrigation_study.study",
   "evidence_files": {
@@ -23,8 +23,8 @@
       "sha256": "1bffc0f893d64e855538a4f0be3a90898def7aee23b267a92833f52eef3b8ded"
     },
     "season-results.json": {
-      "bytes": 27239,
-      "sha256": "71179784c9a4f9567e9e730d601b2e250faed65d038753908baa5901105fdfb0"
+      "bytes": 28619,
+      "sha256": "a7e244c13fe20bc61d261e7cdb6e0f73f8e4063e0737e5b9b0d9136ea8a41071"
     }
   },
   "schema": "irrigation-manifest/v1"
