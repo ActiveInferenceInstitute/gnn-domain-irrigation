@@ -67,22 +67,40 @@ class IrrigationCoreTests(unittest.TestCase):
         scenario = SCENARIOS[3]
         # Independently derive the season's total inflow from the same series the
         # simulator consumes. Each day satisfies
-        # inflow = upstream_delivered + conveyance_loss + downstream_delivered + spill,
+        # inflow = upstream_withdrawn + conveyance_loss + downstream_delivered + spill,
         # so the seasonal accounting components must sum to this total.
         expected_inflow = sum(inflow_series(season))
         for policy in POLICIES:
             with self.subTest(policy=policy):
                 result = run_season(season, scenario, policy).metrics
                 total = (
-                    result["upstream_delivered"]
+                    result["upstream_withdrawn"]
                     + result["conveyance_loss"]
                     + result["downstream_delivered"]
                     + result["spill"]
                 )
-                self.assertGreater(result["upstream_delivered"], 0)
+                self.assertGreater(result["upstream_withdrawn"], 0)
                 self.assertAlmostEqual(total, expected_inflow, places=6)
                 self.assertLess(result["max_balance_error"], 1e-9)
                 self.assertTrue(result["water_balance_ok"])
+
+    def test_upstream_delivered_excludes_excess_waste(self):
+        season = SEASONS[1]
+        scenario = SCENARIOS[2]
+        needed = DAYS * 6.0
+        for policy in POLICIES:
+            with self.subTest(policy=policy):
+                result = run_season(season, scenario, policy).metrics
+                self.assertLessEqual(result["upstream_delivered"], needed + 1e-9)
+                self.assertGreaterEqual(result["upstream_withdrawn"], result["upstream_delivered"])
+                self.assertAlmostEqual(
+                    result["upstream_withdrawn"] - result["upstream_delivered"],
+                    result["waste_excess"],
+                    places=6,
+                )
+        self_interested = run_season(season, scenario, "self_interested").metrics
+        self.assertLess(self_interested["upstream_delivered"], self_interested["upstream_withdrawn"])
+        self.assertGreater(self_interested["waste_excess"], 0.0)
 
 
 if __name__ == "__main__":
