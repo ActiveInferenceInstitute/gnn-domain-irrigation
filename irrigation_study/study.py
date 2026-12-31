@@ -193,8 +193,13 @@ def summarize(rows: list[dict[str, Any]]) -> dict[str, Any]:
             for item in drought_deltas.values()
         ),
         "scenario_count": len(SCENARIOS),
-        "pilot_gate_satisfied": True,
     }
+    gate["pilot_gate_satisfied"] = (
+        len(rows) == len(SCENARIOS) * len(SEASONS) * len(POLICIES)
+        and gate["all_water_balances_close"]
+        and gate["known_drought_stress_conditional_below_self"]
+        and gate["known_drought_stress_equal_below_self"]
+    )
     return {
         "schema": "irrigation-pilot-analysis/v1",
         "unit_of_analysis": "synthetic season within scenario (3 seasons x 4 scenarios x 3 policies)",
@@ -297,7 +302,16 @@ def verify_existing() -> dict[str, Any]:
     for relative, expected in manifest["evidence_files"].items():
         if sha256_file(existing / relative) != expected["sha256"]:
             raise ValueError(f"Evidence changed: {relative}")
-    for relative, expected in manifest["code_files"].items():
+    code_files = manifest["code_files"]
+    if existing == ROOT / "evidence":
+        # The publication binds the original code. Check the current replay separately.
+        receipt = json.loads((ROOT / "replay.json").read_text(encoding="utf-8"))
+        if receipt["manifest_sha256"] != sha256_file(existing / "manifest.json"):
+            raise ValueError("Published manifest changed")
+        if receipt["code_files"].keys() != code_files.keys():
+            raise ValueError("Replay code inventory changed")
+        code_files = receipt["code_files"]
+    for relative, expected in code_files.items():
         if sha256_file(ROOT / relative) != expected:
             raise ValueError(f"Code changed: {relative}")
     with tempfile.TemporaryDirectory(prefix="irrigation-replay-") as folder:
