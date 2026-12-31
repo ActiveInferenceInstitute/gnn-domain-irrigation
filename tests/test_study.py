@@ -15,6 +15,15 @@ class IrrigationStudyTests(unittest.TestCase):
         self.assertEqual(set(protocol["synthetic_input"]["policies"]), set(POLICIES))
         self.assertIn("not calibrated", " ".join(protocol["limitations"]))
 
+    def test_pilot_gate_rejects_failed_all_water_balances_close(self):
+        rows = study.run_all()
+        self.assertTrue(study.summarize(rows)["gate_checks"]["pilot_gate_satisfied"])
+
+        rows[0]["water_balance_ok"] = False
+        gate = study.summarize(rows)["gate_checks"]
+        self.assertFalse(gate["all_water_balances_close"])
+        self.assertFalse(gate["pilot_gate_satisfied"])
+
     def test_generate_and_verify_evidence(self):
         with tempfile.TemporaryDirectory() as folder:
             target = Path(folder) / "evidence"
