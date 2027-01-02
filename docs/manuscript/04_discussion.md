@@ -30,6 +30,12 @@ policy claim follows. See docs/review.md (`docs/review.md`).
 
 The study's scale path is: Start with an upstream and a downstream user maintaining a canal. Add households, tributaries, seasonal supply and competing allocation rules over several years. Next tests should preserve the committed gate, separate synthetic fixtures from empirical data, and evaluate acquisition, inference or policy alternatives under matched budgets.
 
+A separate sensitivity arm could use a pinned
+[GEO_INFER daily USGS discharge series](https://github.com/ActiveInferenceInstitute/GEO_INFER/tree/c5960e250a36add265888c67f4fa25c17ad0663e/GEO-INFER-ACT/examples/gauges)
+to vary external water supply. A declared scaling rule would map river discharge
+to the model's inflow units. The series was not used in this pilot and contains
+no observations of canal delivery, maintenance, or user preferences.
+
 ## Conclusion
 
 Irrigation commons and water rights is a verified, reproducible local study. Its headline results, gate checks and limitations are recorded in the committed evidence and summarized in the results; empirical and deployment claims remain outside this pilot unless independently validated.
